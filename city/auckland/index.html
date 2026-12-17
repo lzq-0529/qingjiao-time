@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Current Time in Auckland (Pacific/Auckland) &amp; Solar Daylight Clock — QingJiao Time</title>
+  <meta name="description" content="Live exact time in Auckland, New Zealand (UTC+13). Real-time solar sunrise/sunset arc, DST status, and interactive meeting overlap planner with 29 global cities." />
+  <link rel="canonical" href="https://time.qingjiaolab.com/city/auckland/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="QingJiao Time" />
+  <meta property="og:title" content="Current Time in Auckland (Pacific/Auckland) &amp; Solar Daylight Clock — QingJiao Time" />
+  <meta property="og:description" content="Live exact time in Auckland, New Zealand (UTC+13). Real-time solar sunrise/sunset arc, DST status, and interactive meeting overlap planner with 29 global cities." />
+  <meta property="og:url" content="https://time.qingjiaolab.com/city/auckland/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Current Time in Auckland (Pacific/Auckland) &amp; Solar Daylight Clock — QingJiao Time" />
+  <meta name="twitter:description" content="Live exact time in Auckland, New Zealand (UTC+13). Real-time solar sunrise/sunset arc, DST status, and interactive meeting overlap planner with 29 global cities." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2318181B'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='21' fill='%23FBFBF9'%3EQ%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('qj_theme');
+        if (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+        if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+      } catch(e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/app.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Current Local Time in Auckland, New Zealand — QingJiao Time","url":"https://time.qingjiaolab.com/city/auckland/","description":"Live local clock, astronomical solar daylight arc, IANA timezone (Pacific/Auckland), and international meeting overlap planner for Auckland."}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What time zone is Auckland in?","acceptedAnswer":{"@type":"Answer","text":"Auckland, New Zealand uses the official IANA time zone Pacific/Auckland, currently at UTC+13 (NZDT)."}},{"@type":"Question","name":"Does Auckland observe Daylight Saving Time?","acceptedAnswer":{"@type":"Answer","text":"Yes, Auckland observes Daylight Saving Time, shifting between UTC+12 (standard) and UTC+13 (DST)."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="/" aria-label="QingJiao Time Home">
+        <span class="brand-mark">Q</span>
+        <span class="brand-name">QingJiao</span>
+        <span class="brand-tag">Time</span>
+      </a>
+
+      <button type="button" class="cmdk-trigger" data-open-cmdk aria-label="Search 30 cities or 435 pairs">
+        <span class="cmdk-trigger-left">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="cmdk-trigger-label">Search 435 Pairs &amp; 30 Cities…</span>
+        </span>
+        <kbd class="cmdk-kbd">⌘K</kbd>
+      </button>
+
+      <nav class="header-nav" aria-label="QingJiao Network">
+        <div class="nav-links">
+          <a class="nav-link" href="https://calc.qingjiaolab.com/" target="_blank" rel="noopener">Calc</a>
+          <a class="nav-link" href="https://text.qingjiaolab.com/" target="_blank" rel="noopener">Text</a>
+          <a class="nav-link" href="https://radar.qingjiaolab.com/" target="_blank" rel="noopener">Radar</a>
+          <a class="nav-link" href="https://tools.qingjiaolab.com/" target="_blank" rel="noopener">Tools</a>
+          <a class="nav-link" href="https://dev.qingjiaolab.com/" target="_blank" rel="noopener">Dev</a>
+        </div>
+        <a class="nav-cta" href="https://global.qingjiaolab.com" target="_blank" rel="noopener">QingJiao Redact ↗</a>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme"></button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+    <section class="hero-section">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">QingJiao Time</a>
+          <span>/</span>
+          <span>Asia-Pacific</span>
+          <span>/</span>
+          <span>Auckland</span>
+        </nav>
+
+        <div class="city-hero-card" id="city-hero-live" data-city-slug="auckland">
+          <div>
+            <div class="hero-eyebrow"><span class="eyebrow-dot"></span>New Zealand · Pacific/Auckland</div>
+            <h1 class="hero-title">Current Time in <em>Auckland</em></h1>
+            <div class="city-big-clock" id="city-hero-clock">4:53 PM</div>
+            <div class="city-big-date" id="city-hero-date">Thursday, December 17, 2026 · UTC+13</div>
+            <div class="city-specs-strip">
+              <span class="tz-pill">IANA: Pacific/Auckland</span>
+              <span class="tz-pill">Airport: AKL</span>
+              <span class="tz-pill">Currency: NZD</span>
+              <span class="tz-pill">Coords: -36.85°, 174.76°</span>
+              <span class="tz-pill">DST Observed</span>
+            </div>
+          </div>
+
+          <div class="city-solar-panel">
+            <div class="section-kicker" style="margin-bottom:8px;">Live Solar Daylight Horizon</div>
+            <div id="city-hero-solar"></div>
+          </div>
+        </div>
+
+        <div class="hero-top" style="margin-top:8px;">
+          <div>
+            <div class="section-kicker">Interactive Meeting Planner</div>
+            <h2 class="section-title">Compare Auckland with Global Hubs</h2>
+          </div>
+          
+      <div class="hero-controls">
+        <button type="button" class="live-pill" id="studio-live-pill" title="Click to return to live ticking clocks">
+          <span class="live-dot"></span><span>Live IANA Clock</span>
+        </button>
+        <div class="date-input-wrap">
+          <input type="date" id="studio-date-input" class="date-input" aria-label="Select date to check DST and overlap" />
+        </div>
+        <div class="seg-control" role="group" aria-label="Time format">
+          <button type="button" class="seg-btn active" id="fmt-12h">12h</button>
+          <button type="button" class="seg-btn" id="fmt-24h">24h</button>
+        </div>
+      </div>
+    
+        </div>
+
+        
+    <section class="studio-card" id="qj-studio" data-initial-cities="auckland,san-francisco,new-york" aria-label="Interactive Multi-City Daylight Studio">
+      <div class="studio-toolbar">
+        <div class="preset-list">
+          <span class="preset-label">Presets</span>
+          <div id="studio-presets" class="preset-list"></div>
+        </div>
+        <div class="toolbar-actions">
+          <button type="button" class="btn-ghost" id="studio-swap-btn" title="Swap first two cities">⇄ Swap</button>
+          <button type="button" class="btn-add-city" id="add-city-btn" aria-haspopup="true">+ Add City</button>
+          <div class="city-picker-popover" id="city-picker-popover" role="dialog" aria-label="Add global hub">
+            <div class="picker-search-wrap">
+              <input type="text" id="picker-search-input" class="picker-search-input" placeholder="Filter 30 global hubs (e.g. Zurich, SFO, Tokyo)…" autocomplete="off" />
+            </div>
+            <div class="picker-list" id="picker-list"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="overlap-bar">
+        <div class="overlap-summary" id="overlap-summary" role="button" tabindex="0" title="Click to snap scrubber to recommended meeting window">
+          <span class="overlap-badge" id="overlap-badge">★ Golden Overlap</span>
+          <span class="overlap-text" id="overlap-text">Computing mutual working hours…</span>
+        </div>
+        <div class="meeting-actions">
+          <div class="duration-group" role="group" aria-label="Meeting duration">
+            <button type="button" class="dur-btn" data-dur="30">30m</button>
+            <button type="button" class="dur-btn" data-dur="45">45m</button>
+            <button type="button" class="dur-btn active" data-dur="60">60m</button>
+          </div>
+          <button type="button" class="btn-action" id="copy-invite-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+            Copy Multi-TZ Invite
+          </button>
+          <button type="button" class="btn-action btn-action-primary" id="download-ics-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M12 14v4"/><path d="m9 16 3 3 3-3"/></svg>
+            Download .ics
+          </button>
+        </div>
+      </div>
+
+      <div class="timeline-stage">
+        <div class="timeline-axis-row">
+          <div class="axis-left-label">
+            <span>Global Hubs &amp; Solar Arc</span>
+            <span>Live IANA</span>
+          </div>
+          <div class="axis-right-wrap">
+            <div class="axis-legend">
+              <span>24-Hour Daylight Spectrum · Drag handle or click any hour to scrub</span>
+              <span class="spectrum-legend">
+                <span class="legend-item"><span class="legend-swatch work"></span>Working 9–18</span>
+                <span class="legend-item"><span class="legend-swatch dawn"></span>Dawn / Dusk</span>
+                <span class="legend-item"><span class="legend-swatch night"></span>Night</span>
+                <span class="legend-item"><span class="legend-swatch overlap"></span>Overlap</span>
+              </span>
+            </div>
+            <div class="axis-ticks" id="axis-ticks"></div>
+          </div>
+        </div>
+
+        <div class="timeline-grid-shell">
+          <div class="city-rows" id="city-rows"></div>
+          <div class="scrubber-overlay-track" id="scrubber-overlay-track">
+            <div class="now-ghost-line" id="now-ghost-line" title="Current real-world time"></div>
+            <div class="scrubber-band" id="scrubber-band">
+              <div class="scrubber-handle" id="scrubber-handle" title="Drag left or right to scrub meeting time">
+                <span class="scrubber-grip">⋮⋮</span>
+                <span id="scrubber-handle-time">Now</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="studio-footer-bar">
+        <span class="studio-tip">Tip: Drag across any daylight strip, press <kbd>←</kbd> <kbd>→</kbd> to nudge 15m, or hit <kbd>⌘K</kbd> to jump across 435 global corridors.</span>
+        <span class="mono" style="font-size:11px;">RFC-5545 .ics · Zero external API calls</span>
+      </div>
+    </section>
+    
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Top 10 Global Pairings</div>
+            <h2 class="section-title">Most Popular Auckland Time Converters</h2>
+            <p class="section-desc">Pre-calculated working-hour overlaps and interactive two-city studios originating from Auckland.</p>
+          </div>
+        </div>
+        <div class="corridor-grid">
+          
+          <a class="corridor-card" href="/new-york-to-auckland/">
+            <div class="corridor-top">
+              <div class="corridor-title">Auckland<span class="corridor-arrow">↔</span>New York</div>
+              <span class="corridor-delta">-18h</span>
+            </div>
+            <div class="corridor-window">
+              <span class="mono" style="font-size:11.5px;">9:00 AM – 12:00 PM</span>
+              <span class="corridor-overlap-tag">★ 3h overlap</span>
+            </div>
+          </a>
+        
+          <a class="corridor-card" href="/san-francisco-to-auckland/">
+            <div class="corridor-top">
+              <div class="corridor-title">Auckland<span class="corridor-arrow">↔</span>San Francisco</div>
+              <span class="corridor-delta">-21h</span>
+            </div>
+            <div class="corridor-window">
+              <span class="mono" style="font-size:11.5px;">9:00 AM – 3:00 PM</span>
+              <span class="corridor-overlap-tag">★ 6h overlap</span>
+            </div>
+          </a>
+        
+          <a class="corridor-card" href="/london-to-auckland/">
+            <div class="corridor-top">
+              <div class="corridor-title">Auckland<span class="corridor-arrow">↔</span>London</div>
+              <span class="corridor-delta">-13h</span>
+            </div>
+            <div class="corridor-window">
+              <span class="mono" style="font-size:11.5px;">8:00 AM – 9:00 AM</span>
+              <span class="corridor-overlap-tag tight">✦ Compromise</span>
+            </div>
+          </a>
+        
+          <a class="corridor-card" href="/tokyo-to-auckland/">
+            <div class="corridor-top">
+              <div class="corridor-title">Auckland<span class="corridor-arrow">↔</span>Tokyo</div>
+              <span class="corridor-delta">-4h</span>
+            </div>
+            <div class="corridor-window">
+              <span class="mono" style="font-size:11.5px;">1:00 PM – 6:00 PM</span>
+              <span class="corridor-overlap-tag">★ 5h overlap</span>
+            </div>
+          </a>
+        
+          <a class="corridor-card" href="/singapore-to-auckland/">
+            <div class="corridor-top">
+              <div class="corridor-title">Auckland<span class="corridor-arrow">↔</span>Singapore</div>
+              <span class="corridor-delta">-5h</span>
+            </div>
+            <div class="corridor-window">
+              <span class="mono" style="font-size:11.5px;">2:00 PM – 6:00 PM</span>
+              <span class="corridor-overlap-tag">★ 4h overlap</span>
+            </div>
+          </a>
+        
+          <a class="corridor-card" href="/berlin-to-auckland/">
+            <div class="corridor-top">
+              <div class="corridor-title">Auckland<span class="corridor-arrow">↔</span>Berlin</div>
+              <span class="corridor-delta">-12h</span>
+            </div>
+            <div class="corridor-window">
+              <span class="mono" style="font-size:11.5px;">9:00 AM – 10:00 AM</span>
+              <span class="corridor-overlap-tag tight">✦ Compromise</span>
+            </div>
+          </a>
+        
+          <a class="corridor-card" href="/paris-to-auckland/">
+            <div class="corridor-top">
+              <div class="corridor-title">Auckland<span class="corridor-arrow">↔</span>Paris</div>
+              <span class="corridor-delta">-12h</span>
+            </div>
+            <div class="corridor-window">
+              <span class="mono" style="font-size:11.5px;">9:00 AM – 10:00 AM</span>
+              <span class="corridor-overlap-tag tight">✦ Compromise</span>
+            </div>
+          </a>
+        
+          <a class="corridor-card" href="/sydney-to-auckland/">
+            <div class="corridor-top">
+              <div class="corridor-title">Auckland<span class="corridor-arrow">↔</span>Sydney</div>
+              <span class="corridor-delta">-2h</span>
+            </div>
+            <div class="corridor-window">
+              <span class="mono" style="font-size:11.5px;">11:00 AM – 6:00 PM</span>
+              <span class="corridor-overlap-tag">★ 7h overlap</span>
+            </div>
+          </a>
+        
+          <a class="corridor-card" href="/dubai-to-auckland/">
+            <div class="corridor-top">
+              <div class="corridor-title">Auckland<span class="corridor-arrow">↔</span>Dubai</div>
+              <span class="corridor-delta">-9h</span>
+            </div>
+            <div class="corridor-window">
+              <span class="mono" style="font-size:11.5px;">5:00 PM – 6:00 PM</span>
+              <span class="corridor-overlap-tag tight">✦ Compromise</span>
+            </div>
+          </a>
+        
+          <a class="corridor-card" href="/shanghai-to-auckland/">
+            <div class="corridor-top">
+              <div class="corridor-title">Auckland<span class="corridor-arrow">↔</span>Shanghai</div>
+              <span class="corridor-delta">-5h</span>
+            </div>
+            <div class="corridor-window">
+              <span class="mono" style="font-size:11.5px;">2:00 PM – 6:00 PM</span>
+              <span class="corridor-overlap-tag">★ 4h overlap</span>
+            </div>
+          </a>
+        
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Complete Global Reach</div>
+            <h2 class="section-title">All Other Auckland Corridors</h2>
+          </div>
+        </div>
+        <div class="hub-grid">
+          
+        <a class="hub-card" href="/hong-kong-to-auckland/">
+          <div>
+            <div class="hub-name">Auckland ↔ Hong Kong</div>
+            <div class="hub-country">Hong Kong SAR · HKG</div>
+          </div>
+          <div class="corridor-delta">-5h</div>
+        </a>
+        
+        <a class="hub-card" href="/seoul-to-auckland/">
+          <div>
+            <div class="hub-name">Auckland ↔ Seoul</div>
+            <div class="hub-country">South Korea · ICN</div>
+          </div>
+          <div class="corridor-delta">-4h</div>
+        </a>
+        
+        <a class="hub-card" href="/toronto-to-auckland/">
+          <div>
+            <div class="hub-name">Auckland ↔ Toronto</div>
+            <div class="hub-country">Canada · YYZ</div>
+          </div>
+          <div class="corridor-delta">-18h</div>
+        </a>
+        
+        <a class="hub-card" href="/chicago-to-auckland/">
+          <div>
+            <div class="hub-name">Auckland ↔ Chicago</div>
+            <div class="hub-country">United States · ORD</div>
+          </div>
+          <div class="corridor-delta">-19h</div>
+        </a>
+        
+        <a class="hub-card" href="/austin-to-auckland/">
+          <div>
+            <div class="hub-name">Auckland ↔ Austin</div>
+            <div class="hub-country">United States · AUS</div>
+          </div>
+          <div class="corridor-delta">-19h</div>
+        </a>
+        
+        <a class="hub-card" href="/seattle-to-auckland/">
+          <div>
+            <div class="hub-name">Auckland ↔ Seattle</div>
+            <div class="hub-country">United States · SEA</div>
+          </div>
+          <div class="corridor-delta">-21h</div>
+        </a>
+        
+        <a class="hub-card" href="/amsterdam-to-auckland/">
+          <div>
+            <div class="hub-name">Auckland ↔ Amsterdam</div>
+            <div class="hub-country">Netherlands · AMS</div>
+          </div>
+          <div class="corridor-delta">-12h</div>
+        </a>
+        
+        <a class="hub-card" href="/zurich-to-auckland/">
+          <div>
+            <div class="hub-name">Auckland ↔ Zurich</div>
+            <div class="hub-country">Switzerland · ZRH</div>
+          </div>
+          <div class="corridor-delta">-12h</div>
+        </a>
+        
+        <a class="hub-card" href="/stockholm-to-auckland/">
+          <div>
+            <div class="hub-name">Auckland ↔ Stockholm</div>
+            <div class="hub-country">Sweden · ARN</div>
+          </div>
+          <div class="corridor-delta">-12h</div>
+        </a>
+        
+        <a class="hub-card" href="/dublin-to-auckland/">
+          <div>
+            <div class="hub-name">Auckland ↔ Dublin</div>
+            <div class="hub-country">Ireland · DUB</div>
+          </div>
+          <div class="corridor-delta">-13h</div>
+        </a>
+        
+        <a class="hub-card" href="/madrid-to-auckland/">
+          <div>
+            <div class="hub-name">Auckland ↔ Madrid</div>
+            <div class="hub-country">Spain · MAD</div>
+          </div>
+          <div class="corridor-delta">-12h</div>
+        </a>
+        
+        <a class="hub-card" href="/mumbai-to-auckland/">
+          <div>
+            <div class="hub-name">Auckland ↔ Mumbai</div>
+            <div class="hub-country">India · BOM</div>
+          </div>
+          <div class="corridor-delta">-7h 30m</div>
+        </a>
+        
+        <a class="hub-card" href="/sao-paulo-to-auckland/">
+          <div>
+            <div class="hub-name">Auckland ↔ São Paulo</div>
+            <div class="hub-country">Brazil · GRU</div>
+          </div>
+          <div class="corridor-delta">-16h</div>
+        </a>
+        
+        <a class="hub-card" href="/vancouver-to-auckland/">
+          <div>
+            <div class="hub-name">Auckland ↔ Vancouver</div>
+            <div class="hub-country">Canada · YVR</div>
+          </div>
+          <div class="corridor-delta">-20h</div>
+        </a>
+        
+        <a class="hub-card" href="/denver-to-auckland/">
+          <div>
+            <div class="hub-name">Auckland ↔ Denver</div>
+            <div class="hub-country">United States · DEN</div>
+          </div>
+          <div class="corridor-delta">-20h</div>
+        </a>
+        
+        <a class="hub-card" href="/bangkok-to-auckland/">
+          <div>
+            <div class="hub-name">Auckland ↔ Bangkok</div>
+            <div class="hub-country">Thailand · BKK</div>
+          </div>
+          <div class="corridor-delta">-6h</div>
+        </a>
+        
+        <a class="hub-card" href="/auckland-to-warsaw/">
+          <div>
+            <div class="hub-name">Auckland ↔ Warsaw</div>
+            <div class="hub-country">Poland · WAW</div>
+          </div>
+          <div class="corridor-delta">-12h</div>
+        </a>
+        
+        <a class="hub-card" href="/auckland-to-tel-aviv/">
+          <div>
+            <div class="hub-name">Auckland ↔ Tel Aviv</div>
+            <div class="hub-country">Israel · TLV</div>
+          </div>
+          <div class="corridor-delta">-11h</div>
+        </a>
+        
+        <a class="hub-card" href="/auckland-to-mexico-city/">
+          <div>
+            <div class="hub-name">Auckland ↔ Mexico City</div>
+            <div class="hub-country">Mexico · MEX</div>
+          </div>
+          <div class="corridor-delta">-19h</div>
+        </a>
+        
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="container">
+        <div class="faq-grid">
+          <div class="faq-card"><h3>What time zone is Auckland in?</h3><p>Auckland, New Zealand uses the official IANA time zone Pacific/Auckland, currently at UTC+13 (NZDT).</p></div><div class="faq-card"><h3>Does Auckland observe Daylight Saving Time?</h3><p>Yes, Auckland observes Daylight Saving Time, shifting between UTC+12 (standard) and UTC+13 (DST).</p></div>
+        </div>
+      </div>
+    </section>
+    
+    <div class="container">
+      <div class="ad-slot" data-slot="bottom"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand-link" href="/">
+          <span class="brand-mark">Q</span>
+          <span class="brand-name">QingJiao</span>
+          <span class="brand-tag">Time</span>
+        </a>
+        <p>Warm Swiss editorial world clock, live solar daylight horizon, and instant multi-timezone meeting planner across 30 global hubs and 435 corridors.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/">Daylight Studio</a>
+        <a href="https://calc.qingjiaolab.com/" target="_blank" rel="noopener">QingJiao Calc</a>
+        <a href="https://text.qingjiaolab.com/" target="_blank" rel="noopener">QingJiao Text</a>
+        <a href="https://radar.qingjiaolab.com/" target="_blank" rel="noopener">QingJiao Radar</a>
+        <a href="https://tools.qingjiaolab.com/" target="_blank" rel="noopener">QingJiao Tools</a>
+        <a href="https://dev.qingjiaolab.com/" target="_blank" rel="noopener">QingJiao Dev</a>
+        <a href="https://global.qingjiaolab.com" target="_blank" rel="noopener">QingJiao Redact ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global ⌘K Command Palette -->
+  <div class="cmdk-backdrop" id="cmdk-backdrop" role="dialog" aria-modal="true" aria-label="Search cities and pairs">
+    <div class="cmdk-dialog">
+      <div class="cmdk-input-row">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink-muted)"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="cmdk-input" class="cmdk-input" placeholder="Jump to any city or pair (e.g. SF London, NYC Tokyo, Zurich)…" autocomplete="off" />
+        <kbd class="cmdk-kbd">Esc</kbd>
+      </div>
+      <div class="cmdk-results" id="cmdk-results"></div>
+      <div class="cmdk-footer">
+        <div class="cmdk-hints">
+          <span><kbd>↑</kbd><kbd>↓</kbd> Navigate</span>
+          <span><kbd>↵</kbd> Open</span>
+          <span><kbd>Esc</kbd> Close</span>
+        </div>
+        <span class="mono">30 hubs · 435 pairs</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="/assets/app.js" defer></script>
+  <script src="/ad-config.js" defer></script>
+</body>
+</html>

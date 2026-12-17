@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tokyo to Dubai Time Converter &amp; Best Meeting Overlap — QingJiao Time</title>
+  <meta name="description" content="Convert time between Tokyo and Dubai (-5h). Interactive 24-hour daylight scrubber, live solar arcs, best meeting window (2:00 PM – 6:00 PM / 9:00 AM – 1:00 PM), and 1-click .ics export." />
+  <link rel="canonical" href="https://time.qingjiaolab.com/tokyo-to-dubai/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="QingJiao Time" />
+  <meta property="og:title" content="Tokyo to Dubai Time Converter &amp; Best Meeting Overlap — QingJiao Time" />
+  <meta property="og:description" content="Convert time between Tokyo and Dubai (-5h). Interactive 24-hour daylight scrubber, live solar arcs, best meeting window (2:00 PM – 6:00 PM / 9:00 AM – 1:00 PM), and 1-click .ics export." />
+  <meta property="og:url" content="https://time.qingjiaolab.com/tokyo-to-dubai/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Tokyo to Dubai Time Converter &amp; Best Meeting Overlap — QingJiao Time" />
+  <meta name="twitter:description" content="Convert time between Tokyo and Dubai (-5h). Interactive 24-hour daylight scrubber, live solar arcs, best meeting window (2:00 PM – 6:00 PM / 9:00 AM – 1:00 PM), and 1-click .ics export." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2318181B'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='21' fill='%23FBFBF9'%3EQ%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('qj_theme');
+        if (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+        if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+      } catch(e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/app.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the time difference between Tokyo and Dubai?","acceptedAnswer":{"@type":"Answer","text":"Dubai is 5 hours behind Tokyo (-5h). Tokyo uses Asia/Tokyo (UTC+9) and Dubai uses Asia/Dubai (UTC+4)."}},{"@type":"Question","name":"What is the best time to schedule a call between Tokyo and Dubai?","acceptedAnswer":{"@type":"Answer","text":"The best standard working-hours overlap between Tokyo and Dubai spans 4h: 2:00 PM – 6:00 PM JST in Tokyo, which corresponds to 9:00 AM – 1:00 PM +04 in Dubai. Use the interactive ghost scrubber above to lock a 30m, 45m, or 60m slot and export an instant .ics calendar invite."}},{"@type":"Question","name":"Does Daylight Saving Time affect the Tokyo to Dubai time difference?","acceptedAnswer":{"@type":"Answer","text":"Neither Tokyo nor Dubai observes Daylight Saving Time, so the -5h difference stays constant all 12 months."}},{"@type":"Question","name":"How far apart are Tokyo and Dubai, and how long is the flight?","acceptedAnswer":{"@type":"Answer","text":"The great-circle distance between Tokyo (HND) and Dubai (DXB) is approximately 7,930 km (4,927 miles), with a typical non-stop commercial flight taking around 9h 50m."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"QingJiao Time","item":"https://time.qingjiaolab.com/"},{"@type":"ListItem","position":2,"name":"Tokyo","item":"https://time.qingjiaolab.com/city/tokyo/"},{"@type":"ListItem","position":3,"name":"Tokyo to Dubai","item":"https://time.qingjiaolab.com/tokyo-to-dubai/"}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="/" aria-label="QingJiao Time Home">
+        <span class="brand-mark">Q</span>
+        <span class="brand-name">QingJiao</span>
+        <span class="brand-tag">Time</span>
+      </a>
+
+      <button type="button" class="cmdk-trigger" data-open-cmdk aria-label="Search 30 cities or 435 pairs">
+        <span class="cmdk-trigger-left">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="cmdk-trigger-label">Search 435 Pairs &amp; 30 Cities…</span>
+        </span>
+        <kbd class="cmdk-kbd">⌘K</kbd>
+      </button>
+
+      <nav class="header-nav" aria-label="QingJiao Network">
+        <div class="nav-links">
+          <a class="nav-link" href="https://calc.qingjiaolab.com/" target="_blank" rel="noopener">Calc</a>
+          <a class="nav-link" href="https://text.qingjiaolab.com/" target="_blank" rel="noopener">Text</a>
+          <a class="nav-link" href="https://radar.qingjiaolab.com/" target="_blank" rel="noopener">Radar</a>
+          <a class="nav-link" href="https://tools.qingjiaolab.com/" target="_blank" rel="noopener">Tools</a>
+          <a class="nav-link" href="https://dev.qingjiaolab.com/" target="_blank" rel="noopener">Dev</a>
+        </div>
+        <a class="nav-cta" href="https://global.qingjiaolab.com" target="_blank" rel="noopener">QingJiao Redact ↗</a>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme"></button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+    <section class="hero-section">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">QingJiao Time</a>
+          <span>/</span>
+          <a href="/city/tokyo/">Tokyo</a>
+          <span>/</span>
+          <span>Tokyo to Dubai</span>
+        </nav>
+
+        <div class="hero-top">
+          <div>
+            <div class="hero-eyebrow"><span class="eyebrow-dot"></span>HND ↔ DXB · Live IANA Pair Studio</div>
+            <h1 class="hero-title">Tokyo <em>to</em> Dubai</h1>
+            <p class="hero-subtitle">Dubai is 5 hours behind Tokyo (-5h). Drag the daylight scrubber below or add a 3rd city to plan your call.</p>
+          </div>
+          
+      <div class="hero-controls">
+        <button type="button" class="live-pill" id="studio-live-pill" title="Click to return to live ticking clocks">
+          <span class="live-dot"></span><span>Live IANA Clock</span>
+        </button>
+        <div class="date-input-wrap">
+          <input type="date" id="studio-date-input" class="date-input" aria-label="Select date to check DST and overlap" />
+        </div>
+        <div class="seg-control" role="group" aria-label="Time format">
+          <button type="button" class="seg-btn active" id="fmt-12h">12h</button>
+          <button type="button" class="seg-btn" id="fmt-24h">24h</button>
+        </div>
+      </div>
+    
+        </div>
+
+        
+    <section class="studio-card" id="qj-studio" data-initial-cities="tokyo,dubai" aria-label="Interactive Multi-City Daylight Studio">
+      <div class="studio-toolbar">
+        <div class="preset-list">
+          <span class="preset-label">Presets</span>
+          <div id="studio-presets" class="preset-list"></div>
+        </div>
+        <div class="toolbar-actions">
+          <button type="button" class="btn-ghost" id="studio-swap-btn" title="Swap first two cities">⇄ Swap</button>
+          <button type="button" class="btn-add-city" id="add-city-btn" aria-haspopup="true">+ Add City</button>
+          <div class="city-picker-popover" id="city-picker-popover" role="dialog" aria-label="Add global hub">
+            <div class="picker-search-wrap">
+              <input type="text" id="picker-search-input" class="picker-search-input" placeholder="Filter 30 global hubs (e.g. Zurich, SFO, Tokyo)…" autocomplete="off" />
+            </div>
+            <div class="picker-list" id="picker-list"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="overlap-bar">
+        <div class="overlap-summary" id="overlap-summary" role="button" tabindex="0" title="Click to snap scrubber to recommended meeting window">
+          <span class="overlap-badge" id="overlap-badge">★ Golden Overlap</span>
+          <span class="overlap-text" id="overlap-text">Computing mutual working hours…</span>
+        </div>
+        <div class="meeting-actions">
+          <div class="duration-group" role="group" aria-label="Meeting duration">
+            <button type="button" class="dur-btn" data-dur="30">30m</button>
+            <button type="button" class="dur-btn" data-dur="45">45m</button>
+            <button type="button" class="dur-btn active" data-dur="60">60m</button>
+          </div>
+          <button type="button" class="btn-action" id="copy-invite-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+            Copy Multi-TZ Invite
+          </button>
+          <button type="button" class="btn-action btn-action-primary" id="download-ics-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M12 14v4"/><path d="m9 16 3 3 3-3"/></svg>
+            Download .ics
+          </button>
+        </div>
+      </div>
+
+      <div class="timeline-stage">
+        <div class="timeline-axis-row">
+          <div class="axis-left-label">
+            <span>Global Hubs &amp; Solar Arc</span>
+            <span>Live IANA</span>
+          </div>
+          <div class="axis-right-wrap">
+            <div class="axis-legend">
+              <span>24-Hour Daylight Spectrum · Drag handle or click any hour to scrub</span>
+              <span class="spectrum-legend">
+                <span class="legend-item"><span class="legend-swatch work"></span>Working 9–18</span>
+                <span class="legend-item"><span class="legend-swatch dawn"></span>Dawn / Dusk</span>
+                <span class="legend-item"><span class="legend-swatch night"></span>Night</span>
+                <span class="legend-item"><span class="legend-swatch overlap"></span>Overlap</span>
+              </span>
+            </div>
+            <div class="axis-ticks" id="axis-ticks"></div>
+          </div>
+        </div>
+
+        <div class="timeline-grid-shell">
+          <div class="city-rows" id="city-rows"></div>
+          <div class="scrubber-overlay-track" id="scrubber-overlay-track">
+            <div class="now-ghost-line" id="now-ghost-line" title="Current real-world time"></div>
+            <div class="scrubber-band" id="scrubber-band">
+              <div class="scrubber-handle" id="scrubber-handle" title="Drag left or right to scrub meeting time">
+                <span class="scrubber-grip">⋮⋮</span>
+                <span id="scrubber-handle-time">Now</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="studio-footer-bar">
+        <span class="studio-tip">Tip: Drag across any daylight strip, press <kbd>←</kbd> <kbd>→</kbd> to nudge 15m, or hit <kbd>⌘K</kbd> to jump across 435 global corridors.</span>
+        <span class="mono" style="font-size:11px;">RFC-5545 .ics · Zero external API calls</span>
+      </div>
+    </section>
+    
+
+        <div class="intel-grid">
+          <div class="intel-card">
+            <div class="intel-label">Time Difference</div>
+            <div class="intel-value">-5h</div>
+            <div class="intel-sub">Dubai is 5 hours behind Tokyo.</div>
+          </div>
+          <div class="intel-card">
+            <div class="intel-label">Golden Overlap (9–18)</div>
+            <div class="intel-value">4h</div>
+            <div class="intel-sub">Tokyo: 2:00 PM – 6:00 PM · Dubai: 9:00 AM – 1:00 PM</div>
+          </div>
+          <div class="intel-card">
+            <div class="intel-label">Distance &amp; Flight</div>
+            <div class="intel-value">7,930 km</div>
+            <div class="intel-sub">4,927 miles (HND ↔ DXB) · ~9h 50m flight</div>
+          </div>
+          <div class="intel-card">
+            <div class="intel-label">DST &amp; IANA Sync</div>
+            <div class="intel-value">Fixed year-round</div>
+            <div class="intel-sub">Asia/Tokyo ↔ Asia/Dubai</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">24-Hour Conversion Matrix</div>
+            <h2 class="section-title">Tokyo to Dubai Hour-by-Hour Table</h2>
+            <p class="section-desc">Click any row below to snap the interactive ghost scrubber straight to that hour and download an <code>.ics</code> invite.</p>
+          </div>
+        </div>
+
+        <div class="table-card">
+          <div class="table-scroll">
+            <table class="compare-table" id="pair-compare-table">
+              <thead>
+                <tr>
+                  <th>Tokyo (UTC+9)</th>
+                  <th>Dubai (UTC+4)</th>
+                  <th>Day Shift</th>
+                  <th>Meeting Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+          <tr class="" data-ref-hour="0" title="Click to jump interactive scrubber to 12:00 AM Tokyo">
+            <td class="mono"><strong>12:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(00:00)</span></td>
+            <td class="mono"><strong>7:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(19:00)</span></td>
+            <td><span class="day-shift-pill minus">-1 day</span></td>
+            <td><span class="status-pill evening"><span class="s-dot"></span>Evening in Dubai</span></td>
+          </tr>
+        
+          <tr class="" data-ref-hour="1" title="Click to jump interactive scrubber to 1:00 AM Tokyo">
+            <td class="mono"><strong>1:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(01:00)</span></td>
+            <td class="mono"><strong>8:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(20:00)</span></td>
+            <td><span class="day-shift-pill minus">-1 day</span></td>
+            <td><span class="status-pill evening"><span class="s-dot"></span>Evening in Dubai</span></td>
+          </tr>
+        
+          <tr class="" data-ref-hour="2" title="Click to jump interactive scrubber to 2:00 AM Tokyo">
+            <td class="mono"><strong>2:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(02:00)</span></td>
+            <td class="mono"><strong>9:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(21:00)</span></td>
+            <td><span class="day-shift-pill minus">-1 day</span></td>
+            <td><span class="status-pill evening"><span class="s-dot"></span>Evening in Dubai</span></td>
+          </tr>
+        
+          <tr class="" data-ref-hour="3" title="Click to jump interactive scrubber to 3:00 AM Tokyo">
+            <td class="mono"><strong>3:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(03:00)</span></td>
+            <td class="mono"><strong>10:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(22:00)</span></td>
+            <td><span class="day-shift-pill minus">-1 day</span></td>
+            <td><span class="status-pill sleeping"><span class="s-dot"></span>Sleeping in Dubai</span></td>
+          </tr>
+        
+          <tr class="" data-ref-hour="4" title="Click to jump interactive scrubber to 4:00 AM Tokyo">
+            <td class="mono"><strong>4:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(04:00)</span></td>
+            <td class="mono"><strong>11:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(23:00)</span></td>
+            <td><span class="day-shift-pill minus">-1 day</span></td>
+            <td><span class="status-pill sleeping"><span class="s-dot"></span>Sleeping in Dubai</span></td>
+          </tr>
+        
+          <tr class="" data-ref-hour="5" title="Click to jump interactive scrubber to 5:00 AM Tokyo">
+            <td class="mono"><strong>5:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(05:00)</span></td>
+            <td class="mono"><strong>12:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(00:00)</span></td>
+            <td><span class="day-shift-pill">Same day</span></td>
+            <td><span class="status-pill sleeping"><span class="s-dot"></span>Sleeping in Dubai</span></td>
+          </tr>
+        
+          <tr class="" data-ref-hour="6" title="Click to jump interactive scrubber to 6:00 AM Tokyo">
+            <td class="mono"><strong>6:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(06:00)</span></td>
+            <td class="mono"><strong>1:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(01:00)</span></td>
+            <td><span class="day-shift-pill">Same day</span></td>
+            <td><span class="status-pill sleeping"><span class="s-dot"></span>Sleeping in Dubai</span></td>
+          </tr>
+        
+          <tr class="" data-ref-hour="7" title="Click to jump interactive scrubber to 7:00 AM Tokyo">
+            <td class="mono"><strong>7:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(07:00)</span></td>
+            <td class="mono"><strong>2:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(02:00)</span></td>
+            <td><span class="day-shift-pill">Same day</span></td>
+            <td><span class="status-pill sleeping"><span class="s-dot"></span>Sleeping in Dubai</span></td>
+          </tr>
+        
+          <tr class="" data-ref-hour="8" title="Click to jump interactive scrubber to 8:00 AM Tokyo">
+            <td class="mono"><strong>8:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(08:00)</span></td>
+            <td class="mono"><strong>3:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(03:00)</span></td>
+            <td><span class="day-shift-pill">Same day</span></td>
+            <td><span class="status-pill sleeping"><span class="s-dot"></span>Sleeping in Dubai</span></td>
+          </tr>
+        
+          <tr class="" data-ref-hour="9" title="Click to jump interactive scrubber to 9:00 AM Tokyo">
+            <td class="mono"><strong>9:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(09:00)</span></td>
+            <td class="mono"><strong>4:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(04:00)</span></td>
+            <td><span class="day-shift-pill">Same day</span></td>
+            <td><span class="status-pill sleeping"><span class="s-dot"></span>Sleeping in Dubai</span></td>
+          </tr>
+        
+          <tr class="" data-ref-hour="10" title="Click to jump interactive scrubber to 10:00 AM Tokyo">
+            <td class="mono"><strong>10:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(10:00)</span></td>
+            <td class="mono"><strong>5:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(05:00)</span></td>
+            <td><span class="day-shift-pill">Same day</span></td>
+            <td><span class="status-pill sleeping"><span class="s-dot"></span>Sleeping in Dubai</span></td>
+          </tr>
+        
+          <tr class="" data-ref-hour="11" title="Click to jump interactive scrubber to 11:00 AM Tokyo">
+            <td class="mono"><strong>11:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(11:00)</span></td>
+            <td class="mono"><strong>6:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(06:00)</span></td>
+            <td><span class="day-shift-pill">Same day</span></td>
+            <td><span class="status-pill sleeping"><span class="s-dot"></span>Sleeping in Dubai</span></td>
+          </tr>
+        
+          <tr class="" data-ref-hour="12" title="Click to jump interactive scrubber to 12:00 PM Tokyo">
+            <td class="mono"><strong>12:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(12:00)</span></td>
+            <td class="mono"><strong>7:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(07:00)</span></td>
+            <td><span class="day-shift-pill">Same day</span></td>
+            <td><span class="status-pill evening"><span class="s-dot"></span>Morning in Dubai</span></td>
+          </tr>
+        
+          <tr class="" data-ref-hour="13" title="Click to jump interactive scrubber to 1:00 PM Tokyo">
+            <td class="mono"><strong>1:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(13:00)</span></td>
+            <td class="mono"><strong>8:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(08:00)</span></td>
+            <td><span class="day-shift-pill">Same day</span></td>
+            <td><span class="status-pill evening"><span class="s-dot"></span>Morning in Dubai</span></td>
+          </tr>
+        
+          <tr class="is-overlap-row" data-ref-hour="14" title="Click to jump interactive scrubber to 2:00 PM Tokyo">
+            <td class="mono"><strong>2:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(14:00)</span></td>
+            <td class="mono"><strong>9:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(09:00)</span></td>
+            <td><span class="day-shift-pill">Same day</span></td>
+            <td><span class="status-pill working"><span class="s-dot"></span>★ Golden Overlap</span></td>
+          </tr>
+        
+          <tr class="is-overlap-row" data-ref-hour="15" title="Click to jump interactive scrubber to 3:00 PM Tokyo">
+            <td class="mono"><strong>3:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(15:00)</span></td>
+            <td class="mono"><strong>10:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(10:00)</span></td>
+            <td><span class="day-shift-pill">Same day</span></td>
+            <td><span class="status-pill working"><span class="s-dot"></span>★ Golden Overlap</span></td>
+          </tr>
+        
+          <tr class="is-overlap-row" data-ref-hour="16" title="Click to jump interactive scrubber to 4:00 PM Tokyo">
+            <td class="mono"><strong>4:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(16:00)</span></td>
+            <td class="mono"><strong>11:00 AM</strong> <span style="color:var(--ink-muted);font-size:12px;">(11:00)</span></td>
+            <td><span class="day-shift-pill">Same day</span></td>
+            <td><span class="status-pill working"><span class="s-dot"></span>★ Golden Overlap</span></td>
+          </tr>
+        
+          <tr class="is-overlap-row" data-ref-hour="17" title="Click to jump interactive scrubber to 5:00 PM Tokyo">
+            <td class="mono"><strong>5:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(17:00)</span></td>
+            <td class="mono"><strong>12:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(12:00)</span></td>
+            <td><span class="day-shift-pill">Same day</span></td>
+            <td><span class="status-pill working"><span class="s-dot"></span>★ Golden Overlap</span></td>
+          </tr>
+        
+          <tr class="" data-ref-hour="18" title="Click to jump interactive scrubber to 6:00 PM Tokyo">
+            <td class="mono"><strong>6:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(18:00)</span></td>
+            <td class="mono"><strong>1:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(13:00)</span></td>
+            <td><span class="day-shift-pill">Same day</span></td>
+            <td><span class="status-pill working"><span class="s-dot"></span>Working in Dubai</span></td>
+          </tr>
+        
+          <tr class="" data-ref-hour="19" title="Click to jump interactive scrubber to 7:00 PM Tokyo">
+            <td class="mono"><strong>7:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(19:00)</span></td>
+            <td class="mono"><strong>2:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(14:00)</span></td>
+            <td><span class="day-shift-pill">Same day</span></td>
+            <td><span class="status-pill working"><span class="s-dot"></span>Working in Dubai</span></td>
+          </tr>
+        
+          <tr class="" data-ref-hour="20" title="Click to jump interactive scrubber to 8:00 PM Tokyo">
+            <td class="mono"><strong>8:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(20:00)</span></td>
+            <td class="mono"><strong>3:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(15:00)</span></td>
+            <td><span class="day-shift-pill">Same day</span></td>
+            <td><span class="status-pill working"><span class="s-dot"></span>Working in Dubai</span></td>
+          </tr>
+        
+          <tr class="" data-ref-hour="21" title="Click to jump interactive scrubber to 9:00 PM Tokyo">
+            <td class="mono"><strong>9:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(21:00)</span></td>
+            <td class="mono"><strong>4:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(16:00)</span></td>
+            <td><span class="day-shift-pill">Same day</span></td>
+            <td><span class="status-pill working"><span class="s-dot"></span>Working in Dubai</span></td>
+          </tr>
+        
+          <tr class="" data-ref-hour="22" title="Click to jump interactive scrubber to 10:00 PM Tokyo">
+            <td class="mono"><strong>10:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(22:00)</span></td>
+            <td class="mono"><strong>5:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(17:00)</span></td>
+            <td><span class="day-shift-pill">Same day</span></td>
+            <td><span class="status-pill working"><span class="s-dot"></span>Working in Dubai</span></td>
+          </tr>
+        
+          <tr class="" data-ref-hour="23" title="Click to jump interactive scrubber to 11:00 PM Tokyo">
+            <td class="mono"><strong>11:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(23:00)</span></td>
+            <td class="mono"><strong>6:00 PM</strong> <span style="color:var(--ink-muted);font-size:12px;">(18:00)</span></td>
+            <td><span class="day-shift-pill">Same day</span></td>
+            <td><span class="status-pill evening"><span class="s-dot"></span>Evening in Dubai</span></td>
+          </tr>
+        
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Scheduling Guide</div>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+          </div>
+        </div>
+        <div class="faq-grid">
+          
+        <div class="faq-card">
+          <h3>What is the time difference between Tokyo and Dubai?</h3>
+          <p>Dubai is 5 hours behind Tokyo (-5h). Tokyo uses Asia/Tokyo (UTC+9) and Dubai uses Asia/Dubai (UTC+4).</p>
+        </div>
+        
+        <div class="faq-card">
+          <h3>What is the best time to schedule a call between Tokyo and Dubai?</h3>
+          <p>The best standard working-hours overlap between Tokyo and Dubai spans 4h: 2:00 PM – 6:00 PM JST in Tokyo, which corresponds to 9:00 AM – 1:00 PM +04 in Dubai. Use the interactive ghost scrubber above to lock a 30m, 45m, or 60m slot and export an instant .ics calendar invite.</p>
+        </div>
+        
+        <div class="faq-card">
+          <h3>Does Daylight Saving Time affect the Tokyo to Dubai time difference?</h3>
+          <p>Neither Tokyo nor Dubai observes Daylight Saving Time, so the -5h difference stays constant all 12 months.</p>
+        </div>
+        
+        <div class="faq-card">
+          <h3>How far apart are Tokyo and Dubai, and how long is the flight?</h3>
+          <p>The great-circle distance between Tokyo (HND) and Dubai (DXB) is approximately 7,930 km (4,927 miles), with a typical non-stop commercial flight taking around 9h 50m.</p>
+        </div>
+        
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Connected Corridors</div>
+            <h2 class="section-title">More Tokyo &amp; Dubai Time Converters</h2>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <a class="btn-ghost" href="/city/tokyo/">Tokyo Clock →</a>
+            <a class="btn-ghost" href="/city/dubai/">Dubai Clock →</a>
+          </div>
+        </div>
+        <div class="corridor-grid">
+          
+          <a class="corridor-card" href="/new-york-to-tokyo/">
+            <div class="corridor-top">
+              <div class="corridor-title">Tokyo<span class="corridor-arrow">↔</span>New York</div>
+              <span class="corridor-delta">-14h</span>
+            </div>
+            <div class="corridor-window">
+              <span>HND → JFK</span>
+              <span style="color:var(--ink-muted);">Open studio →</span>
+            </div>
+          </a>
+        
+          <a class="corridor-card" href="/san-francisco-to-tokyo/">
+            <div class="corridor-top">
+              <div class="corridor-title">Tokyo<span class="corridor-arrow">↔</span>San Francisco</div>
+              <span class="corridor-delta">-17h</span>
+            </div>
+            <div class="corridor-window">
+              <span>HND → SFO</span>
+              <span style="color:var(--ink-muted);">Open studio →</span>
+            </div>
+          </a>
+        
+          <a class="corridor-card" href="/london-to-tokyo/">
+            <div class="corridor-top">
+              <div class="corridor-title">Tokyo<span class="corridor-arrow">↔</span>London</div>
+              <span class="corridor-delta">-9h</span>
+            </div>
+            <div class="corridor-window">
+              <span>HND → LHR</span>
+              <span style="color:var(--ink-muted);">Open studio →</span>
+            </div>
+          </a>
+        
+          <a class="corridor-card" href="/tokyo-to-singapore/">
+            <div class="corridor-top">
+              <div class="corridor-title">Tokyo<span class="corridor-arrow">↔</span>Singapore</div>
+              <span class="corridor-delta">-1h</span>
+            </div>
+            <div class="corridor-window">
+              <span>HND → SIN</span>
+              <span style="color:var(--ink-muted);">Open studio →</span>
+            </div>
+          </a>
+        
+          <a class="corridor-card" href="/tokyo-to-berlin/">
+            <div class="corridor-top">
+              <div class="corridor-title">Tokyo<span class="corridor-arrow">↔</span>Berlin</div>
+              <span class="corridor-delta">-8h</span>
+            </div>
+            <div class="corridor-window">
+              <span>HND → BER</span>
+              <span style="color:var(--ink-muted);">Open studio →</span>
+            </div>
+          </a>
+        
+          <a class="corridor-card" href="/tokyo-to-paris/">
+            <div class="corridor-top">
+              <div class="corridor-title">Tokyo<span class="corridor-arrow">↔</span>Paris</div>
+              <span class="corridor-delta">-8h</span>
+            </div>
+            <div class="corridor-window">
+              <span>HND → CDG</span>
+              <span style="color:var(--ink-muted);">Open studio →</span>
+            </div>
+          </a>
+        
+          <a class="corridor-card" href="/new-york-to-dubai/">
+            <div class="corridor-top">
+              <div class="corridor-title">Dubai<span class="corridor-arrow">↔</span>New York</div>
+              <span class="corridor-delta">-9h</span>
+            </div>
+            <div class="corridor-window">
+              <span>DXB → JFK</span>
+              <span style="color:var(--ink-muted);">Open studio →</span>
+            </div>
+          </a>
+        
+          <a class="corridor-card" href="/san-francisco-to-dubai/">
+            <div class="corridor-top">
+              <div class="corridor-title">Dubai<span class="corridor-arrow">↔</span>San Francisco</div>
+              <span class="corridor-delta">-12h</span>
+            </div>
+            <div class="corridor-window">
+              <span>DXB → SFO</span>
+              <span style="color:var(--ink-muted);">Open studio →</span>
+            </div>
+          </a>
+        
+          <a class="corridor-card" href="/london-to-dubai/">
+            <div class="corridor-top">
+              <div class="corridor-title">Dubai<span class="corridor-arrow">↔</span>London</div>
+              <span class="corridor-delta">-4h</span>
+            </div>
+            <div class="corridor-window">
+              <span>DXB → LHR</span>
+              <span style="color:var(--ink-muted);">Open studio →</span>
+            </div>
+          </a>
+        
+          <a class="corridor-card" href="/singapore-to-dubai/">
+            <div class="corridor-top">
+              <div class="corridor-title">Dubai<span class="corridor-arrow">↔</span>Singapore</div>
+              <span class="corridor-delta">+4h</span>
+            </div>
+            <div class="corridor-window">
+              <span>DXB → SIN</span>
+              <span style="color:var(--ink-muted);">Open studio →</span>
+            </div>
+          </a>
+        
+          <a class="corridor-card" href="/berlin-to-dubai/">
+            <div class="corridor-top">
+              <div class="corridor-title">Dubai<span class="corridor-arrow">↔</span>Berlin</div>
+              <span class="corridor-delta">-3h</span>
+            </div>
+            <div class="corridor-window">
+              <span>DXB → BER</span>
+              <span style="color:var(--ink-muted);">Open studio →</span>
+            </div>
+          </a>
+        
+          <a class="corridor-card" href="/paris-to-dubai/">
+            <div class="corridor-top">
+              <div class="corridor-title">Dubai<span class="corridor-arrow">↔</span>Paris</div>
+              <span class="corridor-delta">-3h</span>
+            </div>
+            <div class="corridor-window">
+              <span>DXB → CDG</span>
+              <span style="color:var(--ink-muted);">Open studio →</span>
+            </div>
+          </a>
+        
+        </div>
+      </div>
+    </section>
+    
+    <div class="container">
+      <div class="ad-slot" data-slot="bottom"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand-link" href="/">
+          <span class="brand-mark">Q</span>
+          <span class="brand-name">QingJiao</span>
+          <span class="brand-tag">Time</span>
+        </a>
+        <p>Warm Swiss editorial world clock, live solar daylight horizon, and instant multi-timezone meeting planner across 30 global hubs and 435 corridors.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/">Daylight Studio</a>
+        <a href="https://calc.qingjiaolab.com/" target="_blank" rel="noopener">QingJiao Calc</a>
+        <a href="https://text.qingjiaolab.com/" target="_blank" rel="noopener">QingJiao Text</a>
+        <a href="https://radar.qingjiaolab.com/" target="_blank" rel="noopener">QingJiao Radar</a>
+        <a href="https://tools.qingjiaolab.com/" target="_blank" rel="noopener">QingJiao Tools</a>
+        <a href="https://dev.qingjiaolab.com/" target="_blank" rel="noopener">QingJiao Dev</a>
+        <a href="https://global.qingjiaolab.com" target="_blank" rel="noopener">QingJiao Redact ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global ⌘K Command Palette -->
+  <div class="cmdk-backdrop" id="cmdk-backdrop" role="dialog" aria-modal="true" aria-label="Search cities and pairs">
+    <div class="cmdk-dialog">
+      <div class="cmdk-input-row">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink-muted)"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="cmdk-input" class="cmdk-input" placeholder="Jump to any city or pair (e.g. SF London, NYC Tokyo, Zurich)…" autocomplete="off" />
+        <kbd class="cmdk-kbd">Esc</kbd>
+      </div>
+      <div class="cmdk-results" id="cmdk-results"></div>
+      <div class="cmdk-footer">
+        <div class="cmdk-hints">
+          <span><kbd>↑</kbd><kbd>↓</kbd> Navigate</span>
+          <span><kbd>↵</kbd> Open</span>
+          <span><kbd>Esc</kbd> Close</span>
+        </div>
+        <span class="mono">30 hubs · 435 pairs</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="/assets/app.js" defer></script>
+  <script src="/ad-config.js" defer></script>
+</body>
+</html>
