@@ -22,7 +22,6 @@
     (function(){
       try {
         var t = localStorage.getItem('qj_theme');
-        if (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
         if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
       } catch(e) {}
     })();
@@ -78,7 +77,7 @@
           <div>
             <div class="hero-eyebrow"><span class="eyebrow-dot"></span>France · Europe/Paris</div>
             <h1 class="hero-title">Current Time in <em>Paris</em></h1>
-            <div class="city-big-clock" id="city-hero-clock">4:53 AM</div>
+            <div class="city-big-clock" id="city-hero-clock">4:59 AM</div>
             <div class="city-big-date" id="city-hero-date">Thursday, December 17, 2026 · UTC+1</div>
             <div class="city-specs-strip">
               <span class="tz-pill">IANA: Europe/Paris</span>

@@ -429,9 +429,7 @@
     }
 
     const saved = localStorage.getItem('qj_theme');
-    const initial = saved === 'dark' || saved === 'light'
-      ? saved
-      : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    const initial = saved === 'dark' ? 'dark' : 'light';
     apply(initial);
 
     if (btn) {
