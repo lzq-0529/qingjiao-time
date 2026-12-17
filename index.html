@@ -26,7 +26,7 @@
       } catch(e) {}
     })();
   </script>
-  <link rel="stylesheet" href="/assets/app.css" />
+  <link rel="stylesheet" href="/assets/app.css?v=3" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"QingJiao Time — World Clock & Solar Daylight Meeting Studio","url":"https://time.qingjiaolab.com/","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Interactive multi-timezone meeting planner, live solar daylight horizon, and 435 global city-pair time zone converters with RFC-5545 .ics export."}</script>
 </head>
 <body>
@@ -94,11 +94,18 @@
           <div id="studio-presets" class="preset-list"></div>
         </div>
         <div class="toolbar-actions">
+          <select id="work-hours-select" class="work-hours-select" aria-label="Working hours window" title="Customize mutual working hours">
+            <option value="8-17">Work 8–17</option>
+            <option value="9-17">Work 9–17</option>
+            <option value="9-18" selected>Work 9–18</option>
+            <option value="10-19">Work 10–19</option>
+          </select>
+          <button type="button" class="btn-ghost" id="share-board-btn" title="Copy shareable link for this exact timezone board">Share Board</button>
           <button type="button" class="btn-ghost" id="studio-swap-btn" title="Swap first two cities">⇄ Swap</button>
           <button type="button" class="btn-add-city" id="add-city-btn" aria-haspopup="true">+ Add City</button>
-          <div class="city-picker-popover" id="city-picker-popover" role="dialog" aria-label="Add global hub">
+          <div class="city-picker-popover" id="city-picker-popover" role="dialog" aria-label="Add any global city or IANA timezone">
             <div class="picker-search-wrap">
-              <input type="text" id="picker-search-input" class="picker-search-input" placeholder="Filter 30 global hubs (e.g. Zurich, SFO, Tokyo)…" autocomplete="off" />
+              <input type="text" id="picker-search-input" class="picker-search-input" placeholder="Search 400+ global cities (e.g. Lisbon, Phoenix, Zurich, Tokyo)…" autocomplete="off" />
             </div>
             <div class="picker-list" id="picker-list"></div>
           </div>
@@ -118,11 +125,17 @@
           </div>
           <button type="button" class="btn-action" id="copy-invite-btn">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
-            Copy Multi-TZ Invite
+            Copy Invite
+          </button>
+          <button type="button" class="btn-action" id="gcal-invite-btn" title="Open pre-filled event in Google Calendar">
+            Google Cal ↗
+          </button>
+          <button type="button" class="btn-action" id="outlook-invite-btn" title="Open pre-filled event in Outlook Web Calendar">
+            Outlook ↗
           </button>
           <button type="button" class="btn-action btn-action-primary" id="download-ics-btn">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M12 14v4"/><path d="m9 16 3 3 3-3"/></svg>
-            Download .ics
+            .ics
           </button>
         </div>
       </div>
@@ -137,7 +150,7 @@
             <div class="axis-legend">
               <span>24-Hour Daylight Spectrum · Drag handle or click any hour to scrub</span>
               <span class="spectrum-legend">
-                <span class="legend-item"><span class="legend-swatch work"></span>Working 9–18</span>
+                <span class="legend-item"><span class="legend-swatch work"></span><span id="legend-work-lbl">Working 9–18</span></span>
                 <span class="legend-item"><span class="legend-swatch dawn"></span>Dawn / Dusk</span>
                 <span class="legend-item"><span class="legend-swatch night"></span>Night</span>
                 <span class="legend-item"><span class="legend-swatch overlap"></span>Overlap</span>
@@ -337,7 +350,7 @@
                   <div class="hub-country">United States · JFK</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="America/New_York">10:59 PM</div>
+                  <div class="hub-live-clock" data-tz="America/New_York">12:23 AM</div>
                   <div class="hub-live-utc">UTC-5</div>
                 </div>
               </a>
@@ -348,7 +361,7 @@
                   <div class="hub-country">United States · SFO</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="America/Los_Angeles">7:59 PM</div>
+                  <div class="hub-live-clock" data-tz="America/Los_Angeles">9:23 PM</div>
                   <div class="hub-live-utc">UTC-8</div>
                 </div>
               </a>
@@ -359,7 +372,7 @@
                   <div class="hub-country">Canada · YYZ</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="America/Toronto">10:59 PM</div>
+                  <div class="hub-live-clock" data-tz="America/Toronto">12:23 AM</div>
                   <div class="hub-live-utc">UTC-5</div>
                 </div>
               </a>
@@ -370,7 +383,7 @@
                   <div class="hub-country">United States · ORD</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="America/Chicago">9:59 PM</div>
+                  <div class="hub-live-clock" data-tz="America/Chicago">11:23 PM</div>
                   <div class="hub-live-utc">UTC-6</div>
                 </div>
               </a>
@@ -381,7 +394,7 @@
                   <div class="hub-country">United States · AUS</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="America/Chicago">9:59 PM</div>
+                  <div class="hub-live-clock" data-tz="America/Chicago">11:23 PM</div>
                   <div class="hub-live-utc">UTC-6</div>
                 </div>
               </a>
@@ -392,7 +405,7 @@
                   <div class="hub-country">United States · SEA</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="America/Los_Angeles">7:59 PM</div>
+                  <div class="hub-live-clock" data-tz="America/Los_Angeles">9:23 PM</div>
                   <div class="hub-live-utc">UTC-8</div>
                 </div>
               </a>
@@ -403,7 +416,7 @@
                   <div class="hub-country">Brazil · GRU</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="America/Sao_Paulo">12:59 AM</div>
+                  <div class="hub-live-clock" data-tz="America/Sao_Paulo">2:23 AM</div>
                   <div class="hub-live-utc">UTC-3</div>
                 </div>
               </a>
@@ -414,7 +427,7 @@
                   <div class="hub-country">Canada · YVR</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="America/Vancouver">8:59 PM</div>
+                  <div class="hub-live-clock" data-tz="America/Vancouver">10:23 PM</div>
                   <div class="hub-live-utc">UTC-7</div>
                 </div>
               </a>
@@ -425,7 +438,7 @@
                   <div class="hub-country">United States · DEN</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="America/Denver">8:59 PM</div>
+                  <div class="hub-live-clock" data-tz="America/Denver">10:23 PM</div>
                   <div class="hub-live-utc">UTC-7</div>
                 </div>
               </a>
@@ -436,7 +449,7 @@
                   <div class="hub-country">Mexico · MEX</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="America/Mexico_City">9:59 PM</div>
+                  <div class="hub-live-clock" data-tz="America/Mexico_City">11:23 PM</div>
                   <div class="hub-live-utc">UTC-6</div>
                 </div>
               </a>
@@ -452,7 +465,7 @@
                   <div class="hub-country">United Kingdom · LHR</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="Europe/London">3:59 AM</div>
+                  <div class="hub-live-clock" data-tz="Europe/London">5:23 AM</div>
                   <div class="hub-live-utc">UTC+0</div>
                 </div>
               </a>
@@ -463,7 +476,7 @@
                   <div class="hub-country">Germany · BER</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="Europe/Berlin">4:59 AM</div>
+                  <div class="hub-live-clock" data-tz="Europe/Berlin">6:23 AM</div>
                   <div class="hub-live-utc">UTC+1</div>
                 </div>
               </a>
@@ -474,7 +487,7 @@
                   <div class="hub-country">France · CDG</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="Europe/Paris">4:59 AM</div>
+                  <div class="hub-live-clock" data-tz="Europe/Paris">6:23 AM</div>
                   <div class="hub-live-utc">UTC+1</div>
                 </div>
               </a>
@@ -485,7 +498,7 @@
                   <div class="hub-country">Netherlands · AMS</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="Europe/Amsterdam">4:59 AM</div>
+                  <div class="hub-live-clock" data-tz="Europe/Amsterdam">6:23 AM</div>
                   <div class="hub-live-utc">UTC+1</div>
                 </div>
               </a>
@@ -496,7 +509,7 @@
                   <div class="hub-country">Switzerland · ZRH</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="Europe/Zurich">4:59 AM</div>
+                  <div class="hub-live-clock" data-tz="Europe/Zurich">6:23 AM</div>
                   <div class="hub-live-utc">UTC+1</div>
                 </div>
               </a>
@@ -507,7 +520,7 @@
                   <div class="hub-country">Sweden · ARN</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="Europe/Stockholm">4:59 AM</div>
+                  <div class="hub-live-clock" data-tz="Europe/Stockholm">6:23 AM</div>
                   <div class="hub-live-utc">UTC+1</div>
                 </div>
               </a>
@@ -518,7 +531,7 @@
                   <div class="hub-country">Ireland · DUB</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="Europe/Dublin">3:59 AM</div>
+                  <div class="hub-live-clock" data-tz="Europe/Dublin">5:23 AM</div>
                   <div class="hub-live-utc">UTC+0</div>
                 </div>
               </a>
@@ -529,7 +542,7 @@
                   <div class="hub-country">Spain · MAD</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="Europe/Madrid">4:59 AM</div>
+                  <div class="hub-live-clock" data-tz="Europe/Madrid">6:23 AM</div>
                   <div class="hub-live-utc">UTC+1</div>
                 </div>
               </a>
@@ -540,7 +553,7 @@
                   <div class="hub-country">Poland · WAW</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="Europe/Warsaw">4:59 AM</div>
+                  <div class="hub-live-clock" data-tz="Europe/Warsaw">6:23 AM</div>
                   <div class="hub-live-utc">UTC+1</div>
                 </div>
               </a>
@@ -556,7 +569,7 @@
                   <div class="hub-country">Japan · HND</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="Asia/Tokyo">12:59 PM</div>
+                  <div class="hub-live-clock" data-tz="Asia/Tokyo">2:23 PM</div>
                   <div class="hub-live-utc">UTC+9</div>
                 </div>
               </a>
@@ -567,7 +580,7 @@
                   <div class="hub-country">Singapore · SIN</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="Asia/Singapore">11:59 AM</div>
+                  <div class="hub-live-clock" data-tz="Asia/Singapore">1:23 PM</div>
                   <div class="hub-live-utc">UTC+8</div>
                 </div>
               </a>
@@ -578,7 +591,7 @@
                   <div class="hub-country">Australia · SYD</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="Australia/Sydney">2:59 PM</div>
+                  <div class="hub-live-clock" data-tz="Australia/Sydney">4:23 PM</div>
                   <div class="hub-live-utc">UTC+11</div>
                 </div>
               </a>
@@ -589,7 +602,7 @@
                   <div class="hub-country">China · PVG</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="Asia/Shanghai">11:59 AM</div>
+                  <div class="hub-live-clock" data-tz="Asia/Shanghai">1:23 PM</div>
                   <div class="hub-live-utc">UTC+8</div>
                 </div>
               </a>
@@ -600,7 +613,7 @@
                   <div class="hub-country">Hong Kong SAR · HKG</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="Asia/Hong_Kong">11:59 AM</div>
+                  <div class="hub-live-clock" data-tz="Asia/Hong_Kong">1:23 PM</div>
                   <div class="hub-live-utc">UTC+8</div>
                 </div>
               </a>
@@ -611,7 +624,7 @@
                   <div class="hub-country">South Korea · ICN</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="Asia/Seoul">12:59 PM</div>
+                  <div class="hub-live-clock" data-tz="Asia/Seoul">2:23 PM</div>
                   <div class="hub-live-utc">UTC+9</div>
                 </div>
               </a>
@@ -622,7 +635,7 @@
                   <div class="hub-country">India · BOM</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="Asia/Kolkata">9:29 AM</div>
+                  <div class="hub-live-clock" data-tz="Asia/Kolkata">10:53 AM</div>
                   <div class="hub-live-utc">UTC+5:30</div>
                 </div>
               </a>
@@ -633,7 +646,7 @@
                   <div class="hub-country">Thailand · BKK</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="Asia/Bangkok">10:59 AM</div>
+                  <div class="hub-live-clock" data-tz="Asia/Bangkok">12:23 PM</div>
                   <div class="hub-live-utc">UTC+7</div>
                 </div>
               </a>
@@ -644,7 +657,7 @@
                   <div class="hub-country">New Zealand · AKL</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="Pacific/Auckland">4:59 PM</div>
+                  <div class="hub-live-clock" data-tz="Pacific/Auckland">6:23 PM</div>
                   <div class="hub-live-utc">UTC+13</div>
                 </div>
               </a>
@@ -660,7 +673,7 @@
                   <div class="hub-country">United Arab Emirates · DXB</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="Asia/Dubai">7:59 AM</div>
+                  <div class="hub-live-clock" data-tz="Asia/Dubai">9:23 AM</div>
                   <div class="hub-live-utc">UTC+4</div>
                 </div>
               </a>
@@ -671,7 +684,7 @@
                   <div class="hub-country">Israel · TLV</div>
                 </div>
                 <div>
-                  <div class="hub-live-clock" data-tz="Asia/Jerusalem">5:59 AM</div>
+                  <div class="hub-live-clock" data-tz="Asia/Jerusalem">7:23 AM</div>
                   <div class="hub-live-utc">UTC+2</div>
                 </div>
               </a>
@@ -747,7 +760,7 @@
     </div>
   </div>
 
-  <script src="/assets/app.js" defer></script>
+  <script src="/assets/app.js?v=3" defer></script>
   <script src="/ad-config.js" defer></script>
 </body>
 </html>

@@ -7,10 +7,57 @@
 
   const CITIES = [{"slug":"new-york","name":"New York","country":"United States","countryCode":"US","region":"Americas","tz":"America/New_York","lat":40.7128,"lon":-74.006,"iata":"JFK","currency":"USD","aliases":["nyc","ny","manhattan","est","edt","eastern","jfk"]},{"slug":"san-francisco","name":"San Francisco","country":"United States","countryCode":"US","region":"Americas","tz":"America/Los_Angeles","lat":37.7749,"lon":-122.4194,"iata":"SFO","currency":"USD","aliases":["sf","bay area","silicon valley","pst","pdt","pacific","sfo","california"]},{"slug":"london","name":"London","country":"United Kingdom","countryCode":"GB","region":"Europe","tz":"Europe/London","lat":51.5074,"lon":-0.1278,"iata":"LHR","currency":"GBP","aliases":["uk","britain","england","gmt","bst","lhr","lon"]},{"slug":"tokyo","name":"Tokyo","country":"Japan","countryCode":"JP","region":"Asia-Pacific","tz":"Asia/Tokyo","lat":35.6762,"lon":139.6503,"iata":"HND","currency":"JPY","aliases":["japan","jp","jst","hnd","nrt","tyo"]},{"slug":"singapore","name":"Singapore","country":"Singapore","countryCode":"SG","region":"Asia-Pacific","tz":"Asia/Singapore","lat":1.3521,"lon":103.8198,"iata":"SIN","currency":"SGD","aliases":["sg","sgt","sin"]},{"slug":"berlin","name":"Berlin","country":"Germany","countryCode":"DE","region":"Europe","tz":"Europe/Berlin","lat":52.52,"lon":13.405,"iata":"BER","currency":"EUR","aliases":["germany","de","cet","cest","ber"]},{"slug":"paris","name":"Paris","country":"France","countryCode":"FR","region":"Europe","tz":"Europe/Paris","lat":48.8566,"lon":2.3522,"iata":"CDG","currency":"EUR","aliases":["france","fr","cet","cest","cdg","par"]},{"slug":"sydney","name":"Sydney","country":"Australia","countryCode":"AU","region":"Asia-Pacific","tz":"Australia/Sydney","lat":-33.8688,"lon":151.2093,"iata":"SYD","currency":"AUD","aliases":["australia","au","aest","aedt","syd"]},{"slug":"dubai","name":"Dubai","country":"United Arab Emirates","countryCode":"AE","region":"Middle East","tz":"Asia/Dubai","lat":25.2048,"lon":55.2708,"iata":"DXB","currency":"AED","aliases":["uae","gst","dxb","emirates"]},{"slug":"shanghai","name":"Shanghai","country":"China","countryCode":"CN","region":"Asia-Pacific","tz":"Asia/Shanghai","lat":31.2304,"lon":121.4737,"iata":"PVG","currency":"CNY","aliases":["china","cn","cst","beijing","pvg","sha"]},{"slug":"hong-kong","name":"Hong Kong","country":"Hong Kong SAR","countryCode":"HK","region":"Asia-Pacific","tz":"Asia/Hong_Kong","lat":22.3193,"lon":114.1694,"iata":"HKG","currency":"HKD","aliases":["hk","hkt","hkg"]},{"slug":"seoul","name":"Seoul","country":"South Korea","countryCode":"KR","region":"Asia-Pacific","tz":"Asia/Seoul","lat":37.5665,"lon":126.978,"iata":"ICN","currency":"KRW","aliases":["korea","kr","kst","icn","sel"]},{"slug":"toronto","name":"Toronto","country":"Canada","countryCode":"CA","region":"Americas","tz":"America/Toronto","lat":43.6532,"lon":-79.3832,"iata":"YYZ","currency":"CAD","aliases":["canada","ca","yyz","ontario","est","edt"]},{"slug":"chicago","name":"Chicago","country":"United States","countryCode":"US","region":"Americas","tz":"America/Chicago","lat":41.8781,"lon":-87.6298,"iata":"ORD","currency":"USD","aliases":["chi","ord","cst","cdt","central","illinois"]},{"slug":"austin","name":"Austin","country":"United States","countryCode":"US","region":"Americas","tz":"America/Chicago","lat":30.2672,"lon":-97.7431,"iata":"AUS","currency":"USD","aliases":["atx","texas","tx","aus","cst","cdt"]},{"slug":"seattle","name":"Seattle","country":"United States","countryCode":"US","region":"Americas","tz":"America/Los_Angeles","lat":47.6062,"lon":-122.3321,"iata":"SEA","currency":"USD","aliases":["sea","washington","wa","pst","pdt","pacific"]},{"slug":"amsterdam","name":"Amsterdam","country":"Netherlands","countryCode":"NL","region":"Europe","tz":"Europe/Amsterdam","lat":52.3676,"lon":4.9041,"iata":"AMS","currency":"EUR","aliases":["netherlands","nl","holland","ams","cet","cest"]},{"slug":"zurich","name":"Zurich","country":"Switzerland","countryCode":"CH","region":"Europe","tz":"Europe/Zurich","lat":47.3769,"lon":8.5417,"iata":"ZRH","currency":"CHF","aliases":["switzerland","ch","zrh","cet","cest"]},{"slug":"stockholm","name":"Stockholm","country":"Sweden","countryCode":"SE","region":"Europe","tz":"Europe/Stockholm","lat":59.3293,"lon":18.0686,"iata":"ARN","currency":"SEK","aliases":["sweden","se","arn","nordic","cet","cest"]},{"slug":"dublin","name":"Dublin","country":"Ireland","countryCode":"IE","region":"Europe","tz":"Europe/Dublin","lat":53.3498,"lon":-6.2603,"iata":"DUB","currency":"EUR","aliases":["ireland","ie","dub","gmt","ist"]},{"slug":"madrid","name":"Madrid","country":"Spain","countryCode":"ES","region":"Europe","tz":"Europe/Madrid","lat":40.4168,"lon":-3.7038,"iata":"MAD","currency":"EUR","aliases":["spain","es","mad","cet","cest"]},{"slug":"mumbai","name":"Mumbai","country":"India","countryCode":"IN","region":"Asia-Pacific","tz":"Asia/Kolkata","lat":19.076,"lon":72.8777,"iata":"BOM","currency":"INR","aliases":["india","in","ist","bom","bombay","bengaluru","delhi"]},{"slug":"sao-paulo","name":"São Paulo","country":"Brazil","countryCode":"BR","region":"Americas","tz":"America/Sao_Paulo","lat":-23.5505,"lon":-46.6333,"iata":"GRU","currency":"BRL","aliases":["brazil","br","sao paulo","brt","gru","sp"]},{"slug":"vancouver","name":"Vancouver","country":"Canada","countryCode":"CA","region":"Americas","tz":"America/Vancouver","lat":49.2827,"lon":-123.1207,"iata":"YVR","currency":"CAD","aliases":["canada","bc","yvr","pst","pdt"]},{"slug":"denver","name":"Denver","country":"United States","countryCode":"US","region":"Americas","tz":"America/Denver","lat":39.7392,"lon":-104.9903,"iata":"DEN","currency":"USD","aliases":["colorado","co","den","mst","mdt","mountain"]},{"slug":"bangkok","name":"Bangkok","country":"Thailand","countryCode":"TH","region":"Asia-Pacific","tz":"Asia/Bangkok","lat":13.7563,"lon":100.5018,"iata":"BKK","currency":"THB","aliases":["thailand","th","bkk","ict"]},{"slug":"auckland","name":"Auckland","country":"New Zealand","countryCode":"NZ","region":"Asia-Pacific","tz":"Pacific/Auckland","lat":-36.8485,"lon":174.7633,"iata":"AKL","currency":"NZD","aliases":["new zealand","nz","akl","nzst","nzdt"]},{"slug":"warsaw","name":"Warsaw","country":"Poland","countryCode":"PL","region":"Europe","tz":"Europe/Warsaw","lat":52.2297,"lon":21.0122,"iata":"WAW","currency":"PLN","aliases":["poland","pl","waw","cet","cest"]},{"slug":"tel-aviv","name":"Tel Aviv","country":"Israel","countryCode":"IL","region":"Middle East","tz":"Asia/Jerusalem","lat":32.0853,"lon":34.7818,"iata":"TLV","currency":"ILS","aliases":["israel","il","tlv","ist","idt","jerusalem"]},{"slug":"mexico-city","name":"Mexico City","country":"Mexico","countryCode":"MX","region":"Americas","tz":"America/Mexico_City","lat":19.4326,"lon":-99.1332,"iata":"MEX","currency":"MXN","aliases":["mexico","mx","cdmx","mex","cst"]}];
   const CITY_MAP = Object.create(null);
+  const TZ_TO_SLUG = Object.create(null);
   CITIES.forEach((c, idx) => {
     c._idx = idx;
     CITY_MAP[c.slug] = c;
+    if (!TZ_TO_SLUG[c.tz]) TZ_TO_SLUG[c.tz] = c.slug;
   });
+
+  // Expand picker & ⌘K to ALL 400+ global IANA timezones supported by browser Intl
+  const ALL_CITIES = CITIES.slice();
+  const REGION_LAT = {
+    Europe: 48, America: 34, Asia: 26, Australia: -31, Pacific: -12, Africa: 4, Atlantic: 32, Indian: -10, Antarctica: -68
+  };
+  function registerGlobalIANACities() {
+    let zones = [];
+    try {
+      if (typeof Intl !== 'undefined' && typeof Intl.supportedValuesOf === 'function') {
+        zones = Intl.supportedValuesOf('timeZone');
+      }
+    } catch (_) {}
+    const nowRef = new Date();
+    for (let i = 0; i < zones.length; i++) {
+      const tz = zones[i];
+      if (!tz || tz.indexOf('/') === -1 || tz.startsWith('Etc/')) continue;
+      if (TZ_TO_SLUG[tz]) continue;
+      const parts = tz.split('/');
+      const region = parts[0];
+      const cityRaw = parts[parts.length - 1].replace(/_/g, ' ');
+      const slug = 'tz-' + tz.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      if (CITY_MAP[slug]) continue;
+      let offMin = 0;
+      try { offMin = getOffsetMinutes(nowRef, tz); } catch (_) { continue; }
+      const lon = Math.max(-180, Math.min(180, (offMin / 60) * 15));
+      const lat = REGION_LAT[region] !== undefined ? REGION_LAT[region] : 25;
+      const obj = {
+        slug,
+        name: cityRaw,
+        country: parts.length > 2 ? parts[1].replace(/_/g, ' ') : region,
+        countryCode: region.slice(0, 2).toUpperCase(),
+        iata: tz.split('/').pop().slice(0, 3).toUpperCase(),
+        tz,
+        region,
+        lat,
+        lon,
+        aliases: [tz.replace(/_/g, ' '), region],
+        isDynamic: true
+      };
+      CITY_MAP[slug] = obj;
+      TZ_TO_SLUG[tz] = slug;
+      ALL_CITIES.push(obj);
+    }
+  }
 
   const PRESETS = [
     { label: 'SF ↔ London', slugs: ['san-francisco', 'london'] },
@@ -162,22 +209,63 @@
     return Math.round((a - b) / 86400000);
   }
 
-  function getStatusInfo(localDecimalHour) {
-    if (localDecimalHour >= 9 && localDecimalHour < 18) {
+  const nextDstCache = Object.create(null);
+  function getNextDSTTransition(tz, refDate) {
+    const key = tz + ':' + refDate.getUTCFullYear() + '-' + refDate.getUTCMonth();
+    if (nextDstCache[key] !== undefined) return nextDstCache[key];
+    const startMs = refDate.getTime();
+    let prevOff = getOffsetMinutes(refDate, tz);
+    const dayMs = 86400000;
+    let foundDay = null;
+    let nextOff = prevOff;
+    for (let d = 1; d <= 366; d += 7) {
+      const probe = new Date(startMs + d * dayMs);
+      const off = getOffsetMinutes(probe, tz);
+      if (off !== prevOff) {
+        let lo = startMs + (d - 7) * dayMs;
+        let hi = startMs + d * dayMs;
+        while (hi - lo > 3600000) {
+          const mid = Math.floor((lo + hi) / 2);
+          if (getOffsetMinutes(new Date(mid), tz) === prevOff) lo = mid;
+          else hi = mid;
+        }
+        foundDay = new Date(hi);
+        nextOff = off;
+        break;
+      }
+    }
+    if (!foundDay) {
+      nextDstCache[key] = null;
+      return null;
+    }
+    const deltaH = (nextOff - prevOff) / 60;
+    const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    const p = getZonedParts(foundDay, tz);
+    const res = `DST ${deltaH > 0 ? '+' : ''}${deltaH}h ${months[p.month - 1]} ${p.day}`;
+    nextDstCache[key] = res;
+    return res;
+  }
+
+  function getStatusInfo(localDecimalHour, workStart, workEnd) {
+    const ws = workStart !== undefined ? workStart : 9;
+    const we = workEnd !== undefined ? workEnd : 18;
+    if (localDecimalHour >= ws && localDecimalHour < we) {
       return { cls: 'working', label: 'Working Hours' };
     }
-    if ((localDecimalHour >= 7 && localDecimalHour < 9) || (localDecimalHour >= 18 && localDecimalHour < 22)) {
-      return { cls: 'evening', label: localDecimalHour < 9 ? 'Morning' : 'Evening' };
+    if ((localDecimalHour >= Math.max(6, ws - 2) && localDecimalHour < ws) || (localDecimalHour >= we && localDecimalHour < Math.min(23, we + 4))) {
+      return { cls: 'evening', label: localDecimalHour < ws ? 'Morning' : 'Evening' };
     }
     return { cls: 'sleeping', label: 'Sleeping' };
   }
 
-  function getSpectrumBand(localHour) {
-    if (localHour >= 9 && localHour < 18) return 'band-work';
-    if (localHour >= 6 && localHour < 8) return 'band-dawn';
-    if (localHour === 8) return 'band-morning';
-    if (localHour >= 18 && localHour < 20) return 'band-dusk';
-    if (localHour >= 20 && localHour < 22) return 'band-late';
+  function getSpectrumBand(localHour, workStart, workEnd) {
+    const ws = workStart !== undefined ? workStart : 9;
+    const we = workEnd !== undefined ? workEnd : 18;
+    if (localHour >= ws && localHour < we) return 'band-work';
+    if (localHour >= Math.max(5, ws - 3) && localHour < ws - 1) return 'band-dawn';
+    if (localHour === ws - 1) return 'band-morning';
+    if (localHour >= we && localHour < Math.min(22, we + 2)) return 'band-dusk';
+    if (localHour >= Math.min(22, we + 2) && localHour < Math.min(24, we + 4)) return 'band-late';
     return 'band-night';
   }
 
@@ -305,10 +393,12 @@
   /* ========================================================================
      Golden Overlap & Best Compromise Calculator
      ======================================================================== */
-  function computeOverlap(cities, refMidnightUTC, durationMin) {
+  function computeOverlap(cities, refMidnightUTC, durationMin, workStart, workEnd) {
+    const ws = workStart !== undefined ? workStart : 9;
+    const we = workEnd !== undefined ? workEnd : 18;
     const slotCount = 48; // 30-min slots across the reference city's 24h day
     const overlapHalfHours = [];
-    let bestCompromiseMin = 540; // fallback 09:00
+    let bestCompromiseMin = ws * 60;
     let bestScore = Infinity;
 
     const overlapHoursSet = new Set();
@@ -324,17 +414,17 @@
         const dec = p.hour + p.minute / 60;
         const endDec = dec + durationMin / 60;
 
-        if (!(dec >= 9 && dec < 18)) {
+        if (!(dec >= ws && dec < we)) {
           allWorking = false;
         }
 
         // Discomfort score considering start + end of meeting
         const midDec = (dec + Math.min(24, endDec)) / 2;
-        if (dec >= 9 && endDec <= 18) {
+        if (dec >= ws && endDec <= we) {
           totalPenalty += 0;
-        } else if (dec >= 8 && endDec <= 19.5) {
+        } else if (dec >= ws - 1 && endDec <= we + 1.5) {
           totalPenalty += 1.2;
-        } else if (dec >= 7 && endDec <= 21) {
+        } else if (dec >= ws - 2 && endDec <= we + 3) {
           totalPenalty += 3.5;
         } else if (midDec >= 6 && midDec <= 22.5) {
           totalPenalty += 8;
@@ -461,6 +551,8 @@
       mode: 'live', // 'live' | 'scrubbed'
       use24h: localStorage.getItem('qj_hour24') === '1',
       durationMin: 60,
+      workStart: 9,
+      workEnd: 18,
       dateStr: '',
       refMinutes: 540,
       lastOverlap: null,
@@ -475,11 +567,46 @@
     }
     syncDateToNow();
 
+    // Hydrate shareable board URL params (?z=..., ?m=..., ?d=..., ?w=9-18)
+    try {
+      const qs = new URLSearchParams(window.location.search);
+      if (qs.get('z')) {
+        const parsed = qs.get('z').split(',').map((item) => {
+          const t = item.trim();
+          if (CITY_MAP[t]) return t;
+          if (TZ_TO_SLUG[t]) return TZ_TO_SLUG[t];
+          return null;
+        }).filter(Boolean);
+        if (parsed.length) state.slugs = parsed.slice(0, 6);
+      }
+      if (qs.get('w') && /^\d+-\d+$/.test(qs.get('w'))) {
+        const [ws, we] = qs.get('w').split('-').map((n) => parseInt(n, 10));
+        if (ws >= 5 && we <= 23 && we > ws) { state.workStart = ws; state.workEnd = we; }
+      }
+      if (qs.get('d')) {
+        const dur = parseInt(qs.get('d'), 10);
+        if ([30, 45, 60].includes(dur)) state.durationMin = dur;
+      }
+      if (qs.get('date') && /^\d{4}-\d{2}-\d{2}$/.test(qs.get('date'))) {
+        state.dateStr = qs.get('date');
+      }
+      if (qs.has('m')) {
+        const m = parseInt(qs.get('m'), 10);
+        if (!isNaN(m) && m >= 0 && m < 1440) {
+          state.mode = 'scrubbed';
+          state.refMinutes = m;
+        }
+      }
+    } catch (_) {}
+
     // DOM references
     const livePillBtn = document.getElementById('studio-live-pill');
     const fmt12Btn = document.getElementById('fmt-12h');
     const fmt24Btn = document.getElementById('fmt-24h');
     const dateInput = document.getElementById('studio-date-input');
+    const workHoursSelect = document.getElementById('work-hours-select');
+    const shareBoardBtn = document.getElementById('share-board-btn');
+    const legendWorkLbl = document.getElementById('legend-work-lbl');
     const presetContainer = document.getElementById('studio-presets');
     const swapBtn = document.getElementById('studio-swap-btn');
     const addCityBtn = document.getElementById('add-city-btn');
@@ -490,6 +617,8 @@
     const overlapBadge = document.getElementById('overlap-badge');
     const overlapText = document.getElementById('overlap-text');
     const copyInviteBtn = document.getElementById('copy-invite-btn');
+    const gcalInviteBtn = document.getElementById('gcal-invite-btn');
+    const outlookInviteBtn = document.getElementById('outlook-invite-btn');
     const downloadIcsBtn = document.getElementById('download-ics-btn');
     const durBtns = root.querySelectorAll('.dur-btn');
     const axisTicksEl = document.getElementById('axis-ticks');
@@ -523,39 +652,44 @@
       }).join('');
     }
 
-    // Render Add City Picker list
+    // Render Add City Picker list (ALL 400+ Global IANA Cities!)
     function renderPickerList(query) {
       if (!pickerList) return;
       const q = (query || '').trim().toLowerCase();
       const now = getSelectedDateObj();
-      const items = CITIES.filter((c) => {
+      const pool = q ? ALL_CITIES : ALL_CITIES.slice(0, 48);
+      const items = pool.filter((c) => {
         if (!q) return true;
-        const hay = `${c.name} ${c.country} ${c.iata} ${c.region} ${(c.aliases || []).join(' ')}`.toLowerCase();
+        const hay = `${c.name} ${c.country} ${c.iata} ${c.tz} ${c.region} ${(c.aliases || []).join(' ')}`.toLowerCase();
         return hay.includes(q);
-      });
+      }).slice(0, 60);
 
       pickerList.innerHTML = items.map((c) => {
         const already = state.slugs.includes(c.slug);
         const p = getZonedParts(now, c.tz);
         const tStr = formatTimeCompact(p.hour, p.minute, state.use24h);
+        const offStr = formatUtcOffset(getOffsetMinutes(now, c.tz));
         return `
           <button type="button" class="picker-item${already ? ' disabled' : ''}" data-pick-slug="${c.slug}" ${already ? 'disabled' : ''}>
             <div>
               <div class="picker-item-name">${c.name} ${already ? '✓' : ''}</div>
-              <div class="picker-item-sub">${c.country} · ${c.iata}</div>
+              <div class="picker-item-sub">${c.country} · ${c.tz} (${offStr})</div>
             </div>
             <div class="picker-item-time">${tStr}</div>
           </button>
         `;
-      }).join('') || '<div class="cmdk-empty">No matching global hubs</div>';
+      }).join('') || '<div class="cmdk-empty">No matching global IANA cities</div>';
     }
 
     // Build structural DOM for city rows & 24h spectrum strips
     function renderStructure() {
       const cities = getActiveCities();
       const refMidnight = getRefMidnightUTC();
-      const overlap = computeOverlap(cities, refMidnight, state.durationMin);
+      const overlap = computeOverlap(cities, refMidnight, state.durationMin, state.workStart, state.workEnd);
       state.lastOverlap = overlap;
+      if (legendWorkLbl) legendWorkLbl.textContent = `Working ${state.workStart}–${state.workEnd}`;
+      if (workHoursSelect) workHoursSelect.value = `${state.workStart}-${state.workEnd}`;
+      durBtns.forEach((b) => b.classList.toggle('active', parseInt(b.getAttribute('data-dur'), 10) === state.durationMin));
 
       // Render Axis Ticks (24 cols)
       if (axisTicksEl) {
@@ -591,7 +725,7 @@
         } else {
           overlapBadge.className = 'overlap-badge compromise';
           overlapBadge.textContent = '✦ Best Compromise';
-          overlapText.innerHTML = `${snippets.join(' · ')} <span class="overlap-hint">No 9–6 overlap · Click to snap →</span>`;
+          overlapText.innerHTML = `${snippets.join(' · ')} <span class="overlap-hint">No ${state.workStart}–${state.workEnd} overlap · Click to snap →</span>`;
         }
       }
 
@@ -603,7 +737,7 @@
           for (let h = 0; h < 24; h++) {
             const cellDate = new Date(refMidnight + h * 3600000);
             const p = getZonedParts(cellDate, city.tz);
-            const band = getSpectrumBand(p.hour);
+            const band = getSpectrumBand(p.hour, state.workStart, state.workEnd);
             const isOvl = overlap.overlapHoursSet.has(h);
             const isMid = p.hour === 0 && p.minute === 0;
             const hasHalf = p.minute === 30;
@@ -630,8 +764,8 @@
               <div class="city-info-col">
                 <div class="city-info-top">
                   <div class="city-name-group">
-                    <a class="city-name-link" href="/city/${city.slug}/">${city.name}</a>
-                    <span class="city-meta-code">${city.iata} · ${city.countryCode}</span>
+                    ${city.isDynamic ? `<span class="city-name-link">${city.name}</span>` : `<a class="city-name-link" href="/city/${city.slug}/">${city.name}</a>`}
+                    <span class="city-meta-code">${city.isDynamic ? city.tz : `${city.iata} · ${city.countryCode}`}</span>
                   </div>
                   <div class="city-row-controls">
                     ${isHome ? '<span class="home-badge">Ref</span>' : `<button type="button" class="row-icon-btn" data-pin-slug="${city.slug}" title="Set ${city.name} as reference timeline">↑</button>`}
@@ -749,7 +883,8 @@
         const dst = isDSTActive(selDate, city.tz);
         const dayDiff = getDayDiff(p, refParts);
         const decHour = p.hour + p.minute / 60;
-        const status = getStatusInfo(decHour);
+        const status = getStatusInfo(decHour, state.workStart, state.workEnd);
+        const nextDst = getNextDSTTransition(city.tz, selDate);
 
         const tp = formatTimeParts(p.hour, p.minute, p.second, state.use24h, state.mode === 'live');
         const clockEl = rowEl.querySelector('[data-el="clock"]');
@@ -764,6 +899,7 @@
           badgesEl.innerHTML = `
             <span class="tz-pill">${abbr} · ${formatUtcOffset(offMin)}</span>
             ${dst ? '<span class="dst-pill" title="Daylight Saving Time active">DST</span>' : ''}
+            ${nextDst ? `<span class="dst-next-pill" title="Upcoming clock transition">${nextDst}</span>` : ''}
             <span class="day-shift-pill ${dayCls}">${dayLbl}</span>
             <span class="status-pill ${status.cls}"><span class="s-dot"></span>${status.label}</span>
           `;
@@ -1123,7 +1259,63 @@
       });
     }
 
-    // Expose API for Pair Table click-to-scrub
+    // Working Hours Selector & Share Board URL
+    if (workHoursSelect) {
+      workHoursSelect.addEventListener('change', () => {
+        const [ws, we] = workHoursSelect.value.split('-').map((n) => parseInt(n, 10));
+        if (!isNaN(ws) && !isNaN(we) && we > ws) {
+          state.workStart = ws;
+          state.workEnd = we;
+          renderStructure();
+          showToast(`Working hours set to ${ws}:00–${we}:00`);
+        }
+      });
+    }
+
+    function buildBoardShareUrl() {
+      const u = new URL(window.location.href);
+      u.search = '';
+      u.searchParams.set('z', getActiveCities().map((c) => c.tz).join(','));
+      u.searchParams.set('w', `${state.workStart}-${state.workEnd}`);
+      u.searchParams.set('d', String(state.durationMin));
+      if (state.mode === 'scrubbed') {
+        u.searchParams.set('date', state.dateStr);
+        u.searchParams.set('m', String(Math.round(state.refMinutes)));
+      }
+      return u.toString();
+    }
+
+    if (shareBoardBtn) {
+      shareBoardBtn.addEventListener('click', () => {
+        const url = buildBoardShareUrl();
+        try { window.history.replaceState(null, '', url); } catch (_) {}
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(() => showToast('Board link copied ✓')).catch(() => fallbackCopy(url));
+        } else {
+          fallbackCopy(url);
+        }
+      });
+    }
+
+    if (gcalInviteBtn) {
+      gcalInviteBtn.addEventListener('click', () => {
+        const { cleanStart, cleanEnd, title, lines } = buildInviteDetails();
+        const details = `Multi-timezone meeting schedule:\n${lines.join('\n')}\n\nPlanned via QingJiao Time (${buildBoardShareUrl()})`;
+        const gUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(title)}&dates=${toIcsUtc(cleanStart)}/${toIcsUtc(cleanEnd)}&details=${encodeURIComponent(details)}`;
+        window.open(gUrl, '_blank', 'noopener,noreferrer');
+      });
+    }
+
+    if (outlookInviteBtn) {
+      outlookInviteBtn.addEventListener('click', () => {
+        const { cleanStart, cleanEnd, title, lines } = buildInviteDetails();
+        const details = `Multi-timezone meeting schedule:\n${lines.join('\n')}\n\nPlanned via QingJiao Time (${buildBoardShareUrl()})`;
+        const oUrl = `https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=${encodeURIComponent(title)}&startdt=${encodeURIComponent(cleanStart.toISOString())}&enddt=${encodeURIComponent(cleanEnd.toISOString())}&body=${encodeURIComponent(details)}`;
+        window.open(oUrl, '_blank', 'noopener,noreferrer');
+      });
+    }
+
+    // Expose API for Pair Table click-to-scrub & ⌘K dynamic city add
     studioAPI = {
       jumpToRefHour(hour) {
         state.mode = 'scrubbed';
@@ -1131,6 +1323,15 @@
         updateDynamicValues();
         root.scrollIntoView({ behavior: 'smooth', block: 'center' });
         showToast(`Scrubbed studio to ${formatTimeCompact(hour, 0, state.use24h)} (${CITY_MAP[state.slugs[0]].name})`);
+      },
+      addCitySlug(slug) {
+        if (!CITY_MAP[slug]) return;
+        if (!state.slugs.includes(slug)) {
+          state.slugs.push(slug);
+          renderStructure();
+          showToast(`Added ${CITY_MAP[slug].name} to timeline`);
+        }
+        root.scrollIntoView({ behavior: 'smooth', block: 'center' });
       }
     };
 
@@ -1289,19 +1490,19 @@
         return { pairs: featuredPairs, cities: topCities, isDefault: true };
       }
 
-      // Match cities
+      // Match cities (ALL 400+ global IANA cities!)
       const matchedCities = [];
-      for (let i = 0; i < CITIES.length; i++) {
-        const c = CITIES[i];
-        const hay = `${c.name} ${c.slug} ${c.iata} ${c.country} ${c.region} ${(c.aliases || []).join(' ')}`.toLowerCase();
+      for (let i = 0; i < ALL_CITIES.length; i++) {
+        const c = ALL_CITIES[i];
+        const hay = `${c.name} ${c.slug} ${c.iata} ${c.country} ${c.tz} ${c.region} ${(c.aliases || []).join(' ')}`.toLowerCase();
         if (tokens.every((t) => hay.includes(t))) {
           const starts = c.name.toLowerCase().startsWith(tokens[0]) ? 0 : 1;
           matchedCities.push({
-            score: starts,
-            type: 'city',
+            score: starts + (c.isDynamic ? 2 : 0),
+            type: c.isDynamic ? 'dynamic-city' : 'city',
             city: c,
-            url: `/city/${c.slug}/`,
-            title: c.name,
+            url: c.isDynamic ? '' : `/city/${c.slug}/`,
+            title: c.isDynamic ? `+ Add ${c.name} to Studio` : c.name,
             sub: `${c.country} · ${c.tz}`
           });
         }
@@ -1430,7 +1631,11 @@
 
     function navigateSelected() {
       const target = currentItems[selectedIdx];
-      if (target && target.url) {
+      if (!target) return;
+      if (target.type === 'dynamic-city' && studioAPI && target.city) {
+        closePalette();
+        studioAPI.addCitySlug(target.city.slug);
+      } else if (target.url) {
         window.location.href = target.url;
       }
     }
@@ -1499,6 +1704,7 @@
      Boot
      ======================================================================== */
   document.addEventListener('DOMContentLoaded', () => {
+    registerGlobalIANACities();
     initTheme();
     initStudio();
     initPairTableInteraction();

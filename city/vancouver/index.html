@@ -26,7 +26,7 @@
       } catch(e) {}
     })();
   </script>
-  <link rel="stylesheet" href="/assets/app.css" />
+  <link rel="stylesheet" href="/assets/app.css?v=3" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Current Local Time in Vancouver, Canada — QingJiao Time","url":"https://time.qingjiaolab.com/city/vancouver/","description":"Live local clock, astronomical solar daylight arc, IANA timezone (America/Vancouver), and international meeting overlap planner for Vancouver."}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What time zone is Vancouver in?","acceptedAnswer":{"@type":"Answer","text":"Vancouver, Canada uses the official IANA time zone America/Vancouver, currently at UTC-7 (MST)."}},{"@type":"Question","name":"Does Vancouver observe Daylight Saving Time?","acceptedAnswer":{"@type":"Answer","text":"Yes, Vancouver observes Daylight Saving Time, shifting between UTC-8 (standard) and UTC-7 (DST)."}}]}</script>
 </head>
@@ -77,7 +77,7 @@
           <div>
             <div class="hero-eyebrow"><span class="eyebrow-dot"></span>Canada · America/Vancouver</div>
             <h1 class="hero-title">Current Time in <em>Vancouver</em></h1>
-            <div class="city-big-clock" id="city-hero-clock">8:59 PM</div>
+            <div class="city-big-clock" id="city-hero-clock">10:23 PM</div>
             <div class="city-big-date" id="city-hero-date">Wednesday, December 16, 2026 · UTC-7</div>
             <div class="city-specs-strip">
               <span class="tz-pill">IANA: America/Vancouver</span>
@@ -123,11 +123,18 @@
           <div id="studio-presets" class="preset-list"></div>
         </div>
         <div class="toolbar-actions">
+          <select id="work-hours-select" class="work-hours-select" aria-label="Working hours window" title="Customize mutual working hours">
+            <option value="8-17">Work 8–17</option>
+            <option value="9-17">Work 9–17</option>
+            <option value="9-18" selected>Work 9–18</option>
+            <option value="10-19">Work 10–19</option>
+          </select>
+          <button type="button" class="btn-ghost" id="share-board-btn" title="Copy shareable link for this exact timezone board">Share Board</button>
           <button type="button" class="btn-ghost" id="studio-swap-btn" title="Swap first two cities">⇄ Swap</button>
           <button type="button" class="btn-add-city" id="add-city-btn" aria-haspopup="true">+ Add City</button>
-          <div class="city-picker-popover" id="city-picker-popover" role="dialog" aria-label="Add global hub">
+          <div class="city-picker-popover" id="city-picker-popover" role="dialog" aria-label="Add any global city or IANA timezone">
             <div class="picker-search-wrap">
-              <input type="text" id="picker-search-input" class="picker-search-input" placeholder="Filter 30 global hubs (e.g. Zurich, SFO, Tokyo)…" autocomplete="off" />
+              <input type="text" id="picker-search-input" class="picker-search-input" placeholder="Search 400+ global cities (e.g. Lisbon, Phoenix, Zurich, Tokyo)…" autocomplete="off" />
             </div>
             <div class="picker-list" id="picker-list"></div>
           </div>
@@ -147,11 +154,17 @@
           </div>
           <button type="button" class="btn-action" id="copy-invite-btn">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
-            Copy Multi-TZ Invite
+            Copy Invite
+          </button>
+          <button type="button" class="btn-action" id="gcal-invite-btn" title="Open pre-filled event in Google Calendar">
+            Google Cal ↗
+          </button>
+          <button type="button" class="btn-action" id="outlook-invite-btn" title="Open pre-filled event in Outlook Web Calendar">
+            Outlook ↗
           </button>
           <button type="button" class="btn-action btn-action-primary" id="download-ics-btn">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M12 14v4"/><path d="m9 16 3 3 3-3"/></svg>
-            Download .ics
+            .ics
           </button>
         </div>
       </div>
@@ -166,7 +179,7 @@
             <div class="axis-legend">
               <span>24-Hour Daylight Spectrum · Drag handle or click any hour to scrub</span>
               <span class="spectrum-legend">
-                <span class="legend-item"><span class="legend-swatch work"></span>Working 9–18</span>
+                <span class="legend-item"><span class="legend-swatch work"></span><span id="legend-work-lbl">Working 9–18</span></span>
                 <span class="legend-item"><span class="legend-swatch dawn"></span>Dawn / Dusk</span>
                 <span class="legend-item"><span class="legend-swatch night"></span>Night</span>
                 <span class="legend-item"><span class="legend-swatch overlap"></span>Overlap</span>
@@ -545,7 +558,7 @@
     </div>
   </div>
 
-  <script src="/assets/app.js" defer></script>
+  <script src="/assets/app.js?v=3" defer></script>
   <script src="/ad-config.js" defer></script>
 </body>
 </html>

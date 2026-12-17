@@ -2201,3 +2201,31 @@ body.is-scrubbing .scrubber-handle {
     opacity: 0.35;
   }
 }
+
+
+/* ── Competitor Parity Additions: Work Hours Select, Next DST Badge, Calendar Links ── */
+.work-hours-select {
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.work-hours-select:hover { border-color: var(--border-strong); }
+.dst-next-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 500;
+  color: var(--ink-muted);
+  background: var(--bg-soft, #F4F3EE);
+  border: 1px solid var(--border);
+}
